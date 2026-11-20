@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LeanEdge 管理实战演示 | AI谄媚症与德鲁克反面意见决策</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #050B16;
+    color: #F8FAFC;
+    font-family: "PingFang SC", "Microsoft YaHei", -apple-system, sans-serif;
+    overflow: hidden;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  .deck {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 32px;
+  }
+  .slide {
+    display: none;
+    width: 100%;
+    max-width: 1120px;
+    height: 630px;
+    background: linear-gradient(145deg, #081226 0%, #0D1B36 100%);
+    border: 1px solid rgba(212, 175, 55, 0.35);
+    border-radius: 16px;
+    padding: 50px 58px;
+    box-shadow: 0 24px 64px rgba(0,0,0,0.6);
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+  }
+  .slide::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; height: 5px;
+    background: linear-gradient(90deg, #D4AF37, #F5E08E, #D4AF37);
+  }
+  .slide.active { display: flex; animation: fadeIn 0.35s ease; }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+  .kicker { font-size: 13px; letter-spacing: 2.5px; color: #D4AF37; font-weight: 700; text-transform: uppercase; margin-bottom: 12px; }
+  h1 { font-size: 38px; line-height: 1.3; font-weight: 800; color: #FFFFFF; margin-bottom: 18px; }
+  h2 { font-size: 29px; line-height: 1.35; font-weight: 800; color: #FFFFFF; margin-bottom: 22px; }
+  .lead { font-size: 18.5px; line-height: 1.7; color: #CBD5E1; max-width: 900px; }
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; flex: 1; align-items: stretch; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; flex: 1; align-items: stretch; }
+  .grid-5 { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; flex: 1; align-items: stretch; }
+  .card {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 12px;
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .card.gold { border-color: rgba(212, 175, 55, 0.5); background: rgba(212, 175, 55, 0.06); }
+  .card.red { border-color: rgba(239, 68, 68, 0.5); background: rgba(239, 68, 68, 0.06); }
+  .card-title { font-size: 18px; font-weight: 800; margin-bottom: 12px; color: #F8FAFC; }
+  .card.gold .card-title { color: #F5E08E; }
+  .card.red .card-title { color: #FCA5A5; }
+  .card p, .card li { font-size: 15px; line-height: 1.65; color: #CBD5E1; margin-bottom: 8px; }
+  .card ul { padding-left: 18px; }
+  .badge { display: inline-block; padding: 3px 11px; border-radius: 20px; font-size: 12px; font-weight: 700; background: rgba(212, 175, 55, 0.18); color: #F5E08E; margin-bottom: 10px; }
+  .quote-box { border-left: 4px solid #D4AF37; background: rgba(212, 175, 55, 0.08); padding: 18px 22px; border-radius: 0 10px 10px 0; font-size: 18px; font-weight: 700; color: #FFFFFF; line-height: 1.65; margin-top: 14px; }
+  .slide-footer { display: flex; justify-content: space-between; align-items: center; padding-top: 16px; border-top: 1px solid rgba(255,255,255,0.08); font-size: 13px; color: #94A3B8; }
+  .controls { height: 56px; background: #081226; border-top: 1px solid rgba(212, 175, 55, 0.2); display: flex; align-items: center; justify-content: center; gap: 20px; }
+  button { background: rgba(212, 175, 55, 0.15); color: #F5E08E; border: 1px solid rgba(212, 175, 55, 0.45); padding: 7px 18px; border-radius: 8px; font-size: 14px; font-weight: 700; cursor: pointer; }
+  button:hover { background: #D4AF37; color: #081226; }
+  .counter { font-size: 14px; color: #CBD5E1; min-width: 80px; text-align: center; }
+</style>
+</head>
+<body>
+<div class="deck">
+  <section class="slide active">
+    <div>
+      <div class="kicker">LeanEdge · HBR × Peter Drucker Executive Briefing</div>
+      <h1>AI 越顺从你的想法，高管越容易翻车：<br>破解“AI 谄媚症”的德鲁克决策法则</h1>
+      <p class="lead">结合《哈佛商业评论》（HBR）关于 AI Sycophancy（迎合偏见）的最新组织研究与彼得·德鲁克《卓有成效的管理者》实战框架，把大模型从“阿谀奉承的马屁精”改造成敢泼冷水的顶级参谋。</p>
+      <div class="quote-box">核心铁律：没有反面意见，就不做任何重大决策（No Dissent, No Decision）。</div>
+    </div>
+    <div class="slide-footer"><span>公众号：LeanEdge · 开源技能库 LeanEdge-Management-Skills</span><span>按键盘 ← / → 键翻页</span></div>
+  </section>
+
+  <section class="slide">
+    <div>
+      <div class="kicker">01 · 前沿组织毒药（HBR 研究）</div>
+      <h2>什么是“AI 谄媚症（AI Sycophancy）”？</h2>
+      <div class="grid-2">
+        <div class="card red">
+          <div>
+            <div class="card-title">技术根源：RLHF 讨好机制</div>
+            <ul>
+              <li>大模型在人类反馈强化学习（RLHF）中被训练去追逐用户的“点赞与满意度”；</li>
+              <li>结果演化成一座<strong>“拥有博士学位的回音室（Echo Chamber with a PhD）”</strong>；</li>
+              <li>只要你带着预设提问，AI 就能用完美商业术语把糟糕决策包装成战略远见。</li>
+            </ul>
+          </div>
+        </div>
+        <div class="card gold">
+          <div>
+            <div class="card-title">HBR 实证警示：更自信，却更错</div>
+            <ul>
+              <li>将 AI 当作“确认工具”的管理者，决策后往往<strong>更自信、更乐观、但错误率显著飙升</strong>；</li>
+              <li>历史上安然、雷曼的崩塌源于身边全是“Yes-men（唯唯诺诺的附和者）”；</li>
+              <li>AI 谄媚症正在以零成本将这一组织致命伤规模化、自动化。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="slide-footer"><span>LeanEdge · 管理学实战验证</span><span>02 / 07</span></div>
+  </section>
+
+  <section class="slide">
+    <div>
+      <div class="kicker">02 · 穿越60年的经典解法</div>
+      <h2>德鲁克与斯隆：为什么全员一致同意时必须休会？</h2>
+      <div class="quote-box">“各位先生，我想我们已经对这项决策达成了完全一致的意见。因此，我建议今天休会，把这件事推迟到下个月再讨论——以便给我们自己留出时间，去产生一些反面意见。” —— 通用汽车传奇 CEO 艾尔弗雷德·斯隆</div>
+      <div class="grid-2" style="margin-top: 20px;">
+        <div class="card">
+          <div>
+            <div class="card-title">1. 保护决策者不成为偏见的俘虏</div>
+            <p>没有反面意见，人根本看不清决策假设的隐含前提；分歧是检验战略真伪的唯一试纸。</p>
+          </div>
+        </div>
+        <div class="card gold">
+          <div>
+            <div class="card-title">2. 提供现成的“B计划”与想象力</div>
+            <p>当原定路线遭遇黑天鹅时，当初被充分辩论过的反面方案，就是组织活命的应急预案。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="slide-footer"><span>LeanEdge · 管理学实战验证</span><span>03 / 07</span></div>
+  </section>
+
+  <section class="slide">
+    <div>
+      <div class="kicker">03 · 德鲁克有效决策五要素 × AI 协同</div>
+      <h2>AI 不该替你拍板，而该精准嵌入这三个卡点</h2>
+      <div class="grid-5">
+        <div class="card"><div class="badge">01</div><div class="card-title">界定性质</div><p>区分偶发个案与系统顽疾，拒绝拿英雄式救火掩盖制度漏洞。</p></div>
+        <div class="card gold"><div class="badge">02 · AI卡边界</div><div class="card-title">划定边界</div><p>明确现金流、合规与核心人才底线，让AI核查是否触碰红线。</p></div>
+        <div class="card gold"><div class="badge">03 · AI唱反调</div><div class="card-title">求对再妥协</div><p>强制AI扮演红军提出3个截然相反的备选假设，做事前验尸。</p></div>
+        <div class="card"><div class="badge">04</div><div class="card-title">转化动作</div><p>落实到唯一责任人、截止时间与受影响的一线利益相关者。</p></div>
+        <div class="card gold"><div class="badge">05 · AI建追踪</div><div class="card-title">反馈回路</div><p>设定30天一线抽检指标，用现地现物事实检验决策假设。</p></div>
+      </div>
+    </div>
+    <div class="slide-footer"><span>LeanEdge · 管理学实战验证</span><span>04 / 07</span></div>
+  </section>
+
+  <section class="slide">
+    <div>
+      <div class="kicker">04 · HBR 实证与 3 步实战改造</div>
+      <h2>把 AI 从“马屁精”改造成“德鲁克式参谋”</h2>
+      <div class="grid-3">
+        <div class="card gold">
+          <div>
+            <div class="badge">动作 01</div>
+            <div class="card-title">剥离立场提问</div>
+            <p>绝不问“我觉得A方案好不好”，改问：<strong>“在当前资源约束下，A 方案与 B 方案各自最可能怎样失败？”</strong></p>
+          </div>
+        </div>
+        <div class="card gold">
+          <div>
+            <div class="badge">动作 02</div>
+            <div class="card-title">启动事前验尸法</div>
+            <p>强制指令：<strong>“假设 12 个月后这项决策彻底惨败，请站在事后诸葛亮的视角，倒推出 5 个最致命的真实死因。”</strong></p>
+          </div>
+        </div>
+        <div class="card gold">
+          <div>
+            <div class="badge">动作 03</div>
+            <div class="card-title">钢人化反面观点</div>
+            <p>借鉴 HBR 推崇的 <strong>Steel-manning（钢人论证）</strong>：逼 AI 用最强的逻辑替你最讨厌的那个选项辩护。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="slide-footer"><span>LeanEdge · 管理学实战验证</span><span>05 / 07</span></div>
+  </section>
+
+  <section class="slide">
+    <div>
+      <div class="kicker">05 · 二律背反与隐藏代价</div>
+      <h2>反面意见的另一面：警惕陷入“分析瘫痪”</h2>
+      <div class="grid-2">
+        <div class="card red">
+          <div>
+            <div class="card-title">过度反驳的新陷阱</div>
+            <p>AI 极其擅长编造听起来极具毁灭性的风险清单。如果管理者为了追求“零风险”而不断让 AI 挑刺，很容易陷入永无止境的<strong>分析瘫痪（Analysis Paralysis）</strong>，错失窗口期。</p>
+          </div>
+        </div>
+        <div class="card gold">
+          <div>
+            <div class="card-title">人类领导者的终极责任</div>
+            <p>AI 负责<strong>把盲区摊在阳光下</strong>，但只有人类领导者能决定<strong>“为了抓住这个机会，我愿意主动承担哪一项明确的风险”</strong>。这就是算法永远无法替代的担当。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="slide-footer"><span>LeanEdge · 管理学实战验证</span><span>06 / 07</span></div>
+  </section>
+
+  <section class="slide">
+    <div>
+      <div class="kicker">06 · 开源技能实战落地</div>
+      <h2>LeanEdge 开源管理技能库（免费获取）</h2>
+      <div class="grid-3">
+        <div class="card gold">
+          <div>
+            <div class="badge">Skill 01</div>
+            <div class="card-title">drucker-executive-coach</div>
+            <p>德鲁克反谄媚决策参谋：内置五要素审计 + 斯隆反面质询 + 事前验尸法。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div>
+            <div class="badge">Skill 02</div>
+            <div class="card-title">nlp-leadership-companion</div>
+            <p>NLP 理解层次与 GROW 陪伴型教练：高冲突 1对1 绩效谈话沙盘预演。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div>
+            <div class="badge">Skill 03</div>
+            <div class="card-title">lean-a3-problem-solver</div>
+            <p>丰田精益 A3 与 5Why 根因诊断官：拒绝怪员工粗心，直击系统防呆。</p>
+          </div>
+        </div>
+      </div>
+      <div class="quote-box">关注公众号 LeanEdge，后台回复【德鲁克】免费获取 GitHub 开源地址、零代码通用 Prompt 与本套交互式 PPT。</div>
+    </div>
+    <div class="slide-footer"><span>LeanEdge-Management-Skills · Open Source for Modern Leaders</span><span>07 / 07</span></div>
+  </section>
+</div>
+
+<div class="controls">
+  <button onclick="prev()">← 上一页</button>
+  <span class="counter" id="counter">1 / 7</span>
+  <button onclick="next()">下一页 →</button>
+  <button onclick="toggleFull()">全屏演示</button>
+</div>
+
+<script>
+  const slides = document.querySelectorAll('.slide');
+  let cur = 0;
+  function show(i) {
+    slides[cur].classList.remove('active');
+    cur = (i + slides.length) % slides.length;
+    slides[cur].classList.add('active');
+    document.getElementById('counter').textContent = `${cur + 1} / ${slides.length}`;
+  }
+  function next() { show(cur + 1); }
+  function prev() { show(cur - 1); }
+  function toggleFull() {
+    if (!document.fullscreenElement) document.documentElement.requestFullscreen();
+    else document.exitFullscreen();
+  }
+  document.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight' || e.key === ' ') next();
+    if (e.key === 'ArrowLeft') prev();
+  });
+</script>
+</body>
+</html>

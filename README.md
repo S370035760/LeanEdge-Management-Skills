@@ -1,0 +1,49 @@
+# LeanEdge-Management-Skills
+
+> 把世界顶级管理学经典、领导力心理学与一线生产运营方法论，**蒸馏为可安装、可运行、陪伴型的开源 AI 技能（Agent Skills）与交互式高管沙盘**。
+
+由公众号 **LeanEdge**（专注 AI 时代的组织治理、领导力与管理学实战）发起并持续开源维护。
+
+---
+
+## 为什么做这个开源库？
+
+市面上绝大多数职场 AI 工具只教你“怎么写周报、怎么润色邮件”，却极少解决管理者真正夜不能寐的难题：
+- 面对重大决策，AI 顺着你的话阿谀奉承（**AI Sycophancy 谄媚症**），没人敢给你泼冷水；
+- 团队出现跨部门甩锅、核心骨干情绪低落、绩效谈话怕谈崩，缺少一个懂人性的**陪伴型教练**；
+- 车间或业务现场反复出现异常，复盘会永远停留在“加强责任心”，找不到真正的系统根因。
+
+**LeanEdge-Management-Skills** 的目标很简单：把**彼得·德鲁克、哈佛商业评论（HBR）、NLP 教练技术、丰田精益 A3 与 DBS 管理体系**蒸馏成开箱即用的标准化 AI Skill——极客可以直接装进 AI Agent，非技术管理者可以直接复制通用 Prompt 放进任意大模型立刻使用。
+
+---
+
+## 开源技能目录（持续更新）
+
+| 技能 ID | 蒸馏源头 | 核心解决场景 | 适用形态 |
+| :--- | :--- | :--- | :--- |
+| [`drucker-executive-coach`](./skills/drucker-executive-coach/) | 彼得·德鲁克《卓有成效的管理者》+ 斯隆反面意见原则 | **破解 AI 谄媚症**：重大决策前强制触发反面质询、边界条件核查、事前验尸与有效决策五要素审计 | Agent Skill (`SKILL.md`) / 通用 Prompt |
+| [`nlp-leadership-companion`](./skills/nlp-leadership-companion/) | NLP 理解层次 + 检定语言模式 + GROW 教练模型 | **陪伴型高管教练**：1对1绩效面谈预演、处理刺头/老油条员工、缓解管理者情绪内耗 | Agent Skill (`SKILL.md`) / 通用 Prompt |
+| [`lean-a3-problem-solver`](./skills/lean-a3-problem-solver/) | 丰田精益生产（TPS）+ 5Why 根因分析 + 防呆设计 | **生产与业务问题诊断**：拒绝表面敷衍复盘，通过苏格拉底式 5Why 追问输出标准 A3 改善报告 | Agent Skill (`SKILL.md`) / 通用 Prompt |
+
+---
+
+## 配套交互式高管实战 HTML PPT（浏览器直接打开）
+
+- [`decks/2026-11-20_AI谄媚与德鲁克决策_高管实战PPT.html`](./decks/2026-11-20_AI谄媚与德鲁克决策_高管实战PPT.html) — 《为什么 AI 越顺从你，决策越危险？HBR × 德鲁克反面意见实战演示》
+- [`decks/2026-11-20_空心金字塔危机_高管实战PPT.html`](./decks/2026-11-20_空心金字塔危机_高管实战PPT.html) — 《AI 降本背后的“空心金字塔”危机与反向学徒制》
+
+---
+
+## 快速使用方式
+
+### 方式一：AI Agent / CLI 用户（Antigravity / Claude Code / Cursor 等）
+直接将 `skills/<skill-name>/` 目录复制到你的全局或项目 `skills/` 目录中，即可在对话中直接唤起对应的管理学专家技能。
+
+### 方式二：零代码职场管理者（任意大模型通用）
+打开任意技能目录下的 `PROMPT_UNIVERSAL.md`，全文复制粘贴到 ChatGPT / Claude / DeepSeek / 豆包 / Kimi 等对话窗口，发送你的真实管理难题即可开启陪伴式推演。
+
+---
+
+## 关注作者
+微信公众号：**LeanEdge**（每周拆解 AI 时代的组织治理、管理学实战与开源领导力技能）
+欢迎提交 Issue 或 PR，一起共建面向 AI 时代的开源管理学兵器库！

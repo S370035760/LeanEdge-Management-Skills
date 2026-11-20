@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LeanEdge 管理实战演示 | AI时代的“空心金字塔”危机与破局</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #050B16;
+    color: #F8FAFC;
+    font-family: "PingFang SC", "Microsoft YaHei", -apple-system, sans-serif;
+    overflow: hidden;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  .deck {
+    flex: 1;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 32px;
+  }
+  .slide {
+    display: none;
+    width: 100%;
+    max-width: 1120px;
+    height: 630px;
+    background: linear-gradient(145deg, #081226 0%, #0D1B36 100%);
+    border: 1px solid rgba(212, 175, 55, 0.35);
+    border-radius: 16px;
+    padding: 52px 60px;
+    box-shadow: 0 24px 64px rgba(0,0,0,0.6);
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+  }
+  .slide::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; height: 5px;
+    background: linear-gradient(90deg, #D4AF37, #F5E08E, #D4AF37);
+  }
+  .slide.active { display: flex; animation: fadeIn 0.35s ease; }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+  .kicker {
+    font-size: 13px;
+    letter-spacing: 2.5px;
+    color: #D4AF37;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+  h1 { font-size: 40px; line-height: 1.3; font-weight: 800; color: #FFFFFF; margin-bottom: 18px; }
+  h2 { font-size: 30px; line-height: 1.35; font-weight: 800; color: #FFFFFF; margin-bottom: 24px; }
+  .lead { font-size: 19px; line-height: 1.7; color: #CBD5E1; max-width: 880px; }
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; flex: 1; align-items: stretch; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; flex: 1; align-items: stretch; }
+  .card {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 12px;
+    padding: 26px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .card.gold { border-color: rgba(212, 175, 55, 0.5); background: rgba(212, 175, 55, 0.06); }
+  .card.red { border-color: rgba(239, 68, 68, 0.5); background: rgba(239, 68, 68, 0.06); }
+  .card-title { font-size: 19px; font-weight: 800; margin-bottom: 14px; color: #F8FAFC; }
+  .card.gold .card-title { color: #F5E08E; }
+  .card.red .card-title { color: #FCA5A5; }
+  .card p, .card li { font-size: 15.5px; line-height: 1.7; color: #CBD5E1; margin-bottom: 10px; }
+  .card ul { padding-left: 18px; }
+  .badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    background: rgba(212, 175, 55, 0.18);
+    color: #F5E08E;
+    margin-bottom: 12px;
+  }
+  .quote-box {
+    border-left: 4px solid #D4AF37;
+    background: rgba(212, 175, 55, 0.08);
+    padding: 20px 24px;
+    border-radius: 0 10px 10px 0;
+    font-size: 19px;
+    font-weight: 700;
+    color: #FFFFFF;
+    line-height: 1.65;
+    margin-top: 16px;
+  }
+  .slide-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 18px;
+    border-top: 1px solid rgba(255,255,255,0.08);
+    font-size: 13px;
+    color: #94A3B8;
+  }
+  .controls {
+    height: 58px;
+    background: #081226;
+    border-top: 1px solid rgba(212, 175, 55, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+  }
+  button {
+    background: rgba(212, 175, 55, 0.15);
+    color: #F5E08E;
+    border: 1px solid rgba(212, 175, 55, 0.45);
+    padding: 8px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  button:hover { background: #D4AF37; color: #081226; }
+  .counter { font-size: 14px; color: #CBD5E1; min-width: 80px; text-align: center; }
+</style>
+</head>
+<body>
+<div class="deck">
+  <!-- Slide 1 -->
+  <section class="slide active">
+    <div>
+      <div class="kicker">LeanEdge · Executive Management Briefing</div>
+      <h1>AI 降本背后的“空心金字塔”危机：<br>砍掉初级岗之后，接班人从哪来？</h1>
+      <p class="lead">结合《哈佛商业评论》（HBR）、BCG、麦肯锡与世界经济论坛最新组织研究，拆解 AI 时代企业人才培养断层与破局实战机制。</p>
+      <div class="quote-box">核心命题：砍掉初级岗省下的是今天的工资，透支的却是五年后整家公司的领导力梯队。</div>
+    </div>
+    <div class="slide-footer">
+      <span>公众号：LeanEdge · AI 时代的组织与领导力实战</span>
+      <span>按键盘 ← / → 键翻页</span>
+    </div>
+  </section>
+
+  <!-- Slide 2 -->
+  <section class="slide">
+    <div>
+      <div class="kicker">01 · 事实与信号</div>
+      <h2>静悄悄的组织重构：初级岗位正在集体消失</h2>
+      <div class="grid-2">
+        <div class="card red">
+          <div>
+            <div class="card-title">账面上的“短期红利”</div>
+            <ul>
+              <li>数据清洗、基础代码、初版 PPT、合同初审被大模型 10 分钟接管；</li>
+              <li>1 名资深骨干 + AI 工具 = 过去 1 个 5 人小组；</li>
+              <li>大量企业并未公开裁员，而是<strong>“静悄悄停止招聘初级员工”</strong>。</li>
+            </ul>
+          </div>
+        </div>
+        <div class="card gold">
+          <div>
+            <div class="card-title">HBR × WEF 的战略警告</div>
+            <ul>
+              <li>初级岗的“苦力活”本质上是组织的<strong>技能试炼场</strong>；</li>
+              <li>商业判断力（Judgment）只能从纠错、肉搏和踩坑中沉淀；</li>
+              <li>底座被掏空后，5 年内组织将陷入无将可用的<strong>“领导力荒漠”</strong>。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="slide-footer"><span>LeanEdge · 管理学实战验证</span><span>02 / 06</span></div>
+  </section>
+
+  <!-- Slide 3 -->
+  <section class="slide">
+    <div>
+      <div class="kicker">02 · 认知风险（BCG 研究）</div>
+      <h2>比裁员更隐蔽的失血：“AI 脑疲劳”与判断力退化</h2>
+      <div class="grid-3">
+        <div class="card">
+          <div>
+            <div class="badge">阶段 1</div>
+            <div class="card-title">沦为被动审阅者</div>
+            <p>AI 直接吐出工整的初稿与模型，员工跳过从零构思、数据验证与逻辑建构过程。</p>
+          </div>
+        </div>
+        <div class="card red">
+          <div>
+            <div class="badge">阶段 2</div>
+            <div class="card-title">AI 脑疲劳 (Brain Fry)</div>
+            <p>高频核对机器海量输出导致精神倦怠与认知惰性，开始习惯性对机器结果点“同意”。</p>
+          </div>
+        </div>
+        <div class="card red">
+          <div>
+            <div class="badge">阶段 3</div>
+            <div class="card-title">组织直觉断层</div>
+            <p>缺乏系统带教导致“影子 AI”蔓延，一旦遭遇算法未覆盖的复杂例外，团队集体失语。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="slide-footer"><span>LeanEdge · 管理学实战验证</span><span>03 / 06</span></div>
+  </section>
+
+  <!-- Slide 4 -->
+  <section class="slide">
+    <div>
+      <div class="kicker">03 · 战略分水岭</div>
+      <h2>管理者的核心抉择：把 AI 当“替代品”还是“增强器”？</h2>
+      <div class="grid-2">
+        <div class="card red">
+          <div>
+            <div class="card-title">替代思维（Automation）</div>
+            <p><strong>核心目标</strong>：今年立刻削减人力成本、缩编初级岗位。</p>
+            <p><strong>管理动作</strong>：考核 AI 使用率与交付速度，放任员工用机器糊弄过程。</p>
+            <p><strong>长期代价</strong>：老手逐渐退场，中层后继无人，组织创新枯竭。</p>
+          </div>
+        </div>
+        <div class="card gold">
+          <div>
+            <div class="card-title">增强思维（Augmentation）</div>
+            <p><strong>核心目标</strong>：用 AI 省掉机械体力，把新人提前推上高维战场。</p>
+            <p><strong>管理动作</strong>：重塑工作流，保留锻炼判断力与客户信任的关键环节。</p>
+            <p><strong>长期红利</strong>：新人成长周期缩短，团队形成“人机协同”代差优势。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="slide-footer"><span>LeanEdge · 管理学实战验证</span><span>04 / 06</span></div>
+  </section>
+
+  <!-- Slide 5 -->
+  <section class="slide">
+    <div>
+      <div class="kicker">04 · 管理学实战落地</div>
+      <h2>破局人才培养断层的 3 个硬核机制（明天就能用）</h2>
+      <div class="grid-3">
+        <div class="card gold">
+          <div>
+            <div class="badge">机制 01</div>
+            <div class="card-title">反向学徒制</div>
+            <p>不再靠做表熬资历。让新人入职即担任 <strong>AI 审计员与挑战者</strong>，每周针对 AI 方案找出 3 个业务漏洞与 2 处未经核实的数据源并公开辩论。</p>
+          </div>
+        </div>
+        <div class="card gold">
+          <div>
+            <div class="badge">机制 02</div>
+            <div class="card-title">保留真实试炼场</div>
+            <p>精细化任务拆解：纯结构化整理交给 AI；涉及<strong>客户博弈、现场异常排查、跨部门妥协</strong>的关键环节刻意留给年轻骨干亲历。</p>
+          </div>
+        </div>
+        <div class="card gold">
+          <div>
+            <div class="badge">机制 03</div>
+            <div class="card-title">鼓励质疑算法</div>
+            <p>重建心理安全区：不考核“AI 生成了多少页 PPT”，而奖励<strong>识破算法幻觉、完成业务最后一公里价值转译</strong>的员工。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="slide-footer"><span>LeanEdge · 管理学实战验证</span><span>05 / 06</span></div>
+  </section>
+
+  <!-- Slide 6 -->
+  <section class="slide">
+    <div>
+      <div class="kicker">05 · 行动自检与延伸工具</div>
+      <h2>给管理者的终极自问与免费实战工具</h2>
+      <div class="quote-box">如果今天为了降本，你用 AI 替掉了团队里所有的初级岗——三年之后，你打算从哪里找下一个能替你扛起整摊业务的核心接班人？</div>
+      <div class="grid-2" style="margin-top: 22px;">
+        <div class="card">
+          <div>
+            <div class="card-title">推荐免费工具 1：agent-autoloop</div>
+            <p>GitHub 开源后台调度器，演示“有界自主 + 关键节点卡片审批”的人机协同边界，适合管理者亲自体验例外管理。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div>
+            <div class="card-title">推荐免费工具 2：doocs/md</div>
+            <p>GitHub 9K+ Star 免费开源 Markdown 排版工具，适合管理者快速沉淀内部复盘文档与知识库手册。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="slide-footer"><span>关注公众号 LeanEdge · 每周拆解 AI 时代的组织与领导力真相</span><span>06 / 06</span></div>
+  </section>
+</div>
+
+<div class="controls">
+  <button onclick="prev()">← 上一页</button>
+  <span class="counter" id="counter">1 / 6</span>
+  <button onclick="next()">下一页 →</button>
+  <button onclick="toggleFull()">全屏演示</button>
+</div>
+
+<script>
+  const slides = document.querySelectorAll('.slide');
+  let cur = 0;
+  function show(i) {
+    slides[cur].classList.remove('active');
+    cur = (i + slides.length) % slides.length;
+    slides[cur].classList.add('active');
+    document.getElementById('counter').textContent = `${cur + 1} / ${slides.length}`;
+  }
+  function next() { show(cur + 1); }
+  function prev() { show(cur - 1); }
+  function toggleFull() {
+    if (!document.fullscreenElement) document.documentElement.requestFullscreen();
+    else document.exitFullscreen();
+  }
+  document.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight' || e.key === ' ') next();
+    if (e.key === 'ArrowLeft') prev();
+  });
+</script>
+</body>
+</html>
