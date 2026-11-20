@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LeanEdge 管理实战演示 | HBR“代理式安全感”与NLP高情商1对1沟通</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #050B16;
+    color: #F8FAFC;
+    font-family: "PingFang SC", "Microsoft YaHei", -apple-system, sans-serif;
+    overflow: hidden;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  .deck { flex: 1; display: flex; align-items: center; justify-content: center; padding: 32px; }
+  .slide {
+    display: none;
+    width: 100%;
+    max-width: 1120px;
+    height: 630px;
+    background: linear-gradient(145deg, #081226 0%, #0D1B36 100%);
+    border: 1px solid rgba(212, 175, 55, 0.35);
+    border-radius: 16px;
+    padding: 50px 58px;
+    box-shadow: 0 24px 64px rgba(0,0,0,0.6);
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+  }
+  .slide::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 5px; background: linear-gradient(90deg, #D4AF37, #F5E08E, #D4AF37); }
+  .slide.active { display: flex; animation: fadeIn 0.35s ease; }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+  .kicker { font-size: 13px; letter-spacing: 2.5px; color: #D4AF37; font-weight: 700; text-transform: uppercase; margin-bottom: 12px; }
+  h1 { font-size: 38px; line-height: 1.3; font-weight: 800; color: #FFFFFF; margin-bottom: 18px; }
+  h2 { font-size: 29px; line-height: 1.35; font-weight: 800; color: #FFFFFF; margin-bottom: 22px; }
+  .lead { font-size: 18.5px; line-height: 1.7; color: #CBD5E1; max-width: 900px; }
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; flex: 1; align-items: stretch; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; flex: 1; align-items: stretch; }
+  .card { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); border-radius: 12px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; }
+  .card.gold { border-color: rgba(212, 175, 55, 0.5); background: rgba(212, 175, 55, 0.06); }
+  .card.red { border-color: rgba(239, 68, 68, 0.5); background: rgba(239, 68, 68, 0.06); }
+  .card-title { font-size: 18px; font-weight: 800; margin-bottom: 12px; color: #F8FAFC; }
+  .card.gold .card-title { color: #F5E08E; }
+  .card.red .card-title { color: #FCA5A5; }
+  .card p, .card li { font-size: 15px; line-height: 1.65; color: #CBD5E1; margin-bottom: 8px; }
+  .card ul { padding-left: 18px; }
+  .badge { display: inline-block; padding: 3px 11px; border-radius: 20px; font-size: 12px; font-weight: 700; background: rgba(212, 175, 55, 0.18); color: #F5E08E; margin-bottom: 10px; }
+  .quote-box { border-left: 4px solid #D4AF37; background: rgba(212, 175, 55, 0.08); padding: 18px 22px; border-radius: 0 10px 10px 0; font-size: 18px; font-weight: 700; color: #FFFFFF; line-height: 1.65; margin-top: 14px; }
+  .level-row { display: flex; gap: 14px; align-items: center; padding: 8px 14px; border-radius: 8px; margin-bottom: 8px; background: rgba(255,255,255,0.03); border-left: 3px solid #D4AF37; font-size: 14.5px; }
+  .level-tag { font-weight: 800; color: #F5E08E; min-width: 110px; }
+  .slide-footer { display: flex; justify-content: space-between; align-items: center; padding-top: 16px; border-top: 1px solid rgba(255,255,255,0.08); font-size: 13px; color: #94A3B8; }
+  .controls { height: 56px; background: #081226; border-top: 1px solid rgba(212, 175, 55, 0.2); display: flex; align-items: center; justify-content: center; gap: 20px; }
+  button { background: rgba(212, 175, 55, 0.15); color: #F5E08E; border: 1px solid rgba(212, 175, 55, 0.45); padding: 7px 18px; border-radius: 8px; font-size: 14px; font-weight: 700; cursor: pointer; }
+  button:hover { background: #D4AF37; color: #081226; }
+  .counter { font-size: 14px; color: #CBD5E1; min-width: 80px; text-align: center; }
+</style>
+</head>
+<body>
+<div class="deck">
+  <section class="slide active">
+    <div>
+      <div class="kicker">LeanEdge · HBR Psychological Safety × NLP Coaching</div>
+      <h1>员工宁愿向 AI 倾诉离职念头，<br>却在 1 对 1 面谈里对主管说“挺好的”</h1>
+      <p class="lead">结合《哈佛商业评论》（HBR）“代理式心理安全感（Safety by Proxy）”最新研究与罗伯特·迪尔茨 NLP 理解层次，拆解高信任管理沟通的底层机制。</p>
+      <div class="quote-box">诊断信号：团队表面越安静、越没人提反对意见，往往离核心骨干突然递交离职信越近。</div>
+    </div>
+    <div class="slide-footer"><span>公众号：LeanEdge · 开源技能库 LeanEdge-Management-Skills</span><span>按键盘 ← / → 键翻页</span></div>
+  </section>
+
+  <section class="slide">
+    <div>
+      <div class="kicker">01 · HBR 前沿现象</div>
+      <h2>“代理式心理安全感（Safety by Proxy）”暴露了什么？</h2>
+      <div class="grid-2">
+        <div class="card red">
+          <div>
+            <div class="card-title">一线真实发生的静默转移</div>
+            <ul>
+              <li>遇到不合理的排期、委屈或职业迷茫，员工第一时间打开 AI 倾诉求助；</li>
+              <li>不敢当面反驳领导方案，就让 AI 生成一份“客观评估报告”借机转达；</li>
+              <li>在 1 对 1 面谈里全程礼貌点头，把真实焦虑锁在对话之外。</li>
+            </ul>
+          </div>
+        </div>
+        <div class="card gold">
+          <div>
+            <div class="card-title">艾米·埃德蒙森等学者的警示</div>
+            <ul>
+              <li>AI 沦为“树洞代理”，不是因为机器更懂人心，而是<strong>人际心理安全感已经破裂</strong>；</li>
+              <li>员工害怕显得无能、怕被贴上“负能量/抗压弱”的标签影响年底绩效；</li>
+              <li><strong>隐性代价</strong>：AI 只能抚慰情绪，无法修正扭曲的流程、薪酬与权责结构。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="slide-footer"><span>LeanEdge · 管理学实战验证</span><span>02 / 07</span></div>
+  </section>
+
+  <section class="slide">
+    <div>
+      <div class="kicker">02 · NLP 理解层次解剖（罗伯特·迪尔茨）</div>
+      <h2>为什么主管一张嘴，下属立刻启动“防御模式”？</h2>
+      <div>
+        <div class="level-row"><span class="level-tag">06 愿景系统</span><span>我们为客户和组织创造什么长期价值？（激励向上）</span></div>
+        <div class="level-row"><span class="level-tag">05 身份认同</span><span>我是怎样的专业人士？<strong>【批评绝对禁区：严禁定性“你这个人态度差”】</strong></span></div>
+        <div class="level-row"><span class="level-tag">04 信念价值</span><span>这件事为什么值得做？团队的底线与原则是什么？</span></div>
+        <div class="level-row"><span class="level-tag">03 能力方法</span><span>完成交付缺少哪项具体技能、方法或 AI 工具？</span></div>
+        <div class="level-row"><span class="level-tag">02 行为事实</span><span>具体在周二哪个环节出现了偏差？<strong>【批评唯一落点：只谈可观察行为】</strong></span></div>
+        <div class="level-row"><span class="level-tag">01 外部环境</span><span>时间、资源、上游接口是否存在客观卡点？</span></div>
+      </div>
+      <div class="quote-box">NLP 沟通铁律：批评必须向下落到“环境与行为”，激励必须向上升到“信念与身份”。</div>
+    </div>
+    <div class="slide-footer"><span>LeanEdge · 管理学实战验证</span><span>03 / 07</span></div>
+  </section>
+
+  <section class="slide">
+    <div>
+      <div class="kicker">03 · AI 时代的新型安全感</div>
+      <h2>警惕第二种沉默：“认知风险（Epistemic Risk）”</h2>
+      <div class="grid-2">
+        <div class="card red">
+          <div>
+            <div class="card-title">新型职场恐惧</div>
+            <ul>
+              <li><strong>怕被说无能</strong>：不敢承认自己看不懂 AI 模型的推理过程；</li>
+              <li><strong>怕被说偷懒</strong>：私下偷偷用 AI 干活，表面却隐瞒使用痕迹；</li>
+              <li><strong>盲从算法</strong>：全组都在附和 AI 方案时，没人敢举手说“我觉得 AI 算错了”。</li>
+            </ul>
+          </div>
+        </div>
+        <div class="card gold">
+          <div>
+            <div class="card-title">高阶领导者的破冰示范</div>
+            <ul>
+              <li>主管自己在会议上率先承认“这个工具的逻辑我也有盲区”；</li>
+              <li>把“发现 AI 幻觉与流程缺陷”列为团队公开表扬行为；</li>
+              <li>让团队确信：质疑权威和质疑算法，都不会换来穿小鞋。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="slide-footer"><span>LeanEdge · 管理学实战验证</span><span>04 / 07</span></div>
+  </section>
+
+  <section class="slide">
+    <div>
+      <div class="kicker">04 · AI × NLP 实战三步法</div>
+      <h2>把 1 对 1 面谈从“演戏”变成“重建信任的现场”</h2>
+      <div class="grid-3">
+        <div class="card gold">
+          <div>
+            <div class="badge">动作 01</div>
+            <div class="card-title">检定去标签</div>
+            <p>面谈前把你对下属的情绪抱怨发给 AI，要求用 <strong>NLP 检定语言模式</strong>清洗掉所有主观标签，只保留可验证的行为事实清单。</p>
+          </div>
+        </div>
+        <div class="card gold">
+          <div>
+            <div class="badge">动作 02</div>
+            <div class="card-title">红蓝沙盘预演</div>
+            <p>让 AI 扮演防备心极重、爱甩锅或情绪低落的下属，提前对练 3 轮，打磨出<strong>“先接住情绪、再启发追问”</strong>的开场白。</p>
+          </div>
+        </div>
+        <div class="card gold">
+          <div>
+            <div class="badge">动作 03</div>
+            <div class="card-title">48 小时行动兑现</div>
+            <p>面谈后 48 小时内，亲自帮下属解决 1 个他反馈的真实流程卡点。<strong>行动兑现一次，胜过说一百句“把公司当家”。</strong></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="slide-footer"><span>LeanEdge · 管理学实战验证</span><span>05 / 07</span></div>
+  </section>
+
+  <section class="slide">
+    <div>
+      <div class="kicker">05 · 二律背反与边界</div>
+      <h2>心理安全感 ≠ 放弃高标准，切忌滑向“老好人管理”</h2>
+      <div class="grid-2">
+        <div class="card red">
+          <div>
+            <div class="card-title">常见误读：舒适区陷阱</div>
+            <p>高心理安全感 + 低绩效标准 = <strong>松散的舒适区</strong>。一味顺着情绪哄人、不敢直面交付差距，最终会逼走真正想打胜仗的顶尖人才。</p>
+          </div>
+        </div>
+        <div class="card gold">
+          <div>
+            <div class="card-title">HBR 黄金象限：高安全 × 高标准</div>
+            <p>真正的心理安全感，是<strong>“对事极度严苛，对人极度尊重”</strong>——允许员工暴露问题、质疑方案，同时对交付底线寸步不让。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="slide-footer"><span>LeanEdge · 管理学实战验证</span><span>06 / 07</span></div>
+  </section>
+
+  <section class="slide">
+    <div>
+      <div class="kicker">06 · 开源技能实战落地</div>
+      <h2>免费获取：NLP 领导力陪伴型教练开源技能</h2>
+      <div class="quote-box">灵魂自问：最近三个月里，你的核心下属在 1 对 1 沟通时，有没有当面反驳过你哪怕一次？如果没有，你觉得是因为你全对，还是他已经不再对你讲真话了？</div>
+      <div class="card gold" style="margin-top: 20px;">
+        <div>
+          <div class="card-title">开源技能：nlp-leadership-companion（LeanEdge-Management-Skills）</div>
+          <p>内置 NLP 六大理解层次诊断、检定语言去标签协议与 3 轮高情商 1 对 1 角色扮演沙盘。关注公众号 <strong>LeanEdge</strong>，后台回复关键词 <strong>【NLP】</strong> 免费领取 GitHub 地址、零代码通用 Prompt 与本套交互式 PPT。</p>
+        </div>
+      </div>
+    </div>
+    <div class="slide-footer"><span>LeanEdge-Management-Skills · Open Source for Modern Leaders</span><span>07 / 07</span></div>
+  </section>
+</div>
+
+<div class="controls">
+  <button onclick="prev()">← 上一页</button>
+  <span class="counter" id="counter">1 / 7</span>
+  <button onclick="next()">下一页 →</button>
+  <button onclick="toggleFull()">全屏演示</button>
+</div>
+
+<script>
+  const slides = document.querySelectorAll('.slide');
+  let cur = 0;
+  function show(i) {
+    slides[cur].classList.remove('active');
+    cur = (i + slides.length) % slides.length;
+    slides[cur].classList.add('active');
+    document.getElementById('counter').textContent = `${cur + 1} / ${slides.length}`;
+  }
+  function next() { show(cur + 1); }
+  function prev() { show(cur - 1); }
+  function toggleFull() {
+    if (!document.fullscreenElement) document.documentElement.requestFullscreen();
+    else document.exitFullscreen();
+  }
+  document.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight' || e.key === ' ') next();
+    if (e.key === 'ArrowLeft') prev();
+  });
+</script>
+</body>
+</html>
