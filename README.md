@@ -24,6 +24,7 @@
 | [`drucker-executive-coach`](./skills/drucker-executive-coach/) | 彼得·德鲁克《卓有成效的管理者》+ 斯隆反面意见原则 | **破解 AI 谄媚症**：重大决策前强制触发反面质询、边界条件核查、事前验尸与有效决策五要素审计 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 | [`nlp-leadership-companion`](./skills/nlp-leadership-companion/) | NLP 理解层次 + 检定语言模式 + GROW 教练模型 | **陪伴型高管教练**：1对1绩效面谈预演、处理刺头/老油条员工、缓解管理者情绪内耗 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 | [`lean-a3-problem-solver`](./skills/lean-a3-problem-solver/) | 丰田精益生产（TPS）+ 5Why 根因分析 + 防呆设计 | **生产与业务问题诊断**：拒绝表面敷衍复盘，通过苏格拉底式 5Why 追问输出标准 A3 改善报告 | Agent Skill (`SKILL.md`) / 通用 Prompt |
+| [`boss-framing-translator`](./skills/boss-framing-translator/) | 商业经营算账 + 向上管理博弈论 + A/B 拍板框架 | **破除“好学生汇报”陷阱**：30 秒把被动苦劳流水账重构为带 ROI 账本、止损红线与追问底牌的老板视角方案 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 
 ---
 
