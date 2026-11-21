@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LeanEdge 深度实战演示 | 破除“好学生陷阱”：从卖苦力到老板思维的阶层跃迁</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #050B16; color: #F8FAFC; font-family: "PingFang SC", "Microsoft YaHei", -apple-system, sans-serif; overflow: hidden; height: 100vh; display: flex; flex-direction: column; }
+  .deck { flex: 1; display: flex; align-items: center; justify-content: center; padding: 32px; }
+  .slide {
+    display: none; width: 100%; max-width: 1120px; height: 630px;
+    background: linear-gradient(145deg, #081226 0%, #0D1B36 100%);
+    border: 1px solid rgba(212, 175, 55, 0.35); border-radius: 16px; padding: 50px 58px;
+    box-shadow: 0 24px 64px rgba(0,0,0,0.6); flex-direction: column; justify-content: space-between; position: relative; overflow: hidden;
+  }
+  .slide::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 5px; background: linear-gradient(90deg, #D4AF37, #F5E08E, #D4AF37); }
+  .slide.active { display: flex; animation: fadeIn 0.35s ease; }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+  .kicker { font-size: 13px; letter-spacing: 2.5px; color: #D4AF37; font-weight: 700; text-transform: uppercase; margin-bottom: 12px; }
+  h1 { font-size: 38px; line-height: 1.3; font-weight: 800; color: #FFFFFF; margin-bottom: 18px; }
+  h2 { font-size: 29px; line-height: 1.35; font-weight: 800; color: #FFFFFF; margin-bottom: 22px; }
+  .lead { font-size: 18.5px; line-height: 1.7; color: #CBD5E1; max-width: 900px; }
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; flex: 1; align-items: stretch; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; flex: 1; align-items: stretch; }
+  .card { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); border-radius: 12px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; }
+  .card.gold { border-color: rgba(212, 175, 55, 0.5); background: rgba(212, 175, 55, 0.06); }
+  .card.red { border-color: rgba(239, 68, 68, 0.5); background: rgba(239, 68, 68, 0.06); }
+  .card-title { font-size: 18px; font-weight: 800; margin-bottom: 12px; color: #F8FAFC; }
+  .card.gold .card-title { color: #F5E08E; }
+  .card.red .card-title { color: #FCA5A5; }
+  .card p, .card li { font-size: 15px; line-height: 1.65; color: #CBD5E1; margin-bottom: 8px; }
+  .card ul { padding-left: 18px; }
+  .badge { display: inline-block; padding: 3px 11px; border-radius: 20px; font-size: 12px; font-weight: 700; background: rgba(212, 175, 55, 0.18); color: #F5E08E; margin-bottom: 10px; }
+  .quote-box { border-left: 4px solid #D4AF37; background: rgba(212, 175, 55, 0.08); padding: 18px 22px; border-radius: 0 10px 10px 0; font-size: 18px; font-weight: 700; color: #FFFFFF; line-height: 1.65; margin-top: 14px; }
+  .tier { display: flex; gap: 16px; align-items: center; padding: 12px 18px; border-radius: 10px; margin-bottom: 12px; background: rgba(255,255,255,0.03); border-left: 4px solid #D4AF37; font-size: 15.5px; }
+  .tier.low { border-left-color: #EF4444; }
+  .tier-tag { font-weight: 800; color: #F5E08E; min-width: 150px; }
+  .tier.low .tier-tag { color: #FCA5A5; }
+  .slide-footer { display: flex; justify-content: space-between; align-items: center; padding-top: 16px; border-top: 1px solid rgba(255,255,255,0.08); font-size: 13px; color: #94A3B8; }
+  .controls { height: 56px; background: #081226; border-top: 1px solid rgba(212, 175, 55, 0.2); display: flex; align-items: center; justify-content: center; gap: 20px; }
+  button { background: rgba(212, 175, 55, 0.15); color: #F5E08E; border: 1px solid rgba(212, 175, 55, 0.45); padding: 7px 18px; border-radius: 8px; font-size: 14px; font-weight: 700; cursor: pointer; }
+  button:hover { background: #D4AF37; color: #081226; }
+  .counter { font-size: 14px; color: #CBD5E1; min-width: 80px; text-align: center; }
+</style>
+</head>
+<body>
+<div class="deck">
+  <section class="slide active">
+    <div>
+      <div class="kicker">LeanEdge · Education × Wealth × Social Mobility</div>
+      <h1>为什么当年最听话的“好学生”，<br>进社会后反而最容易被老板拿捏？</h1>
+      <p class="lead">剥开教育契约与商业契约的底层冲突，看清从“卖时间换薪水”到“掌定价权、分利润”的四级财富分配梯。</p>
+      <div class="quote-box">核心真相：学校花十六年教你做一颗完美的螺丝钉，而商业与财富系统只重赏搭机器、扛风险的人。</div>
+    </div>
+    <div class="slide-footer"><span>公众号：LeanEdge · 回复【资料】领飞书总库</span><span>按键盘 ← / → 键翻页</span></div>
+  </section>
+
+  <section class="slide">
+    <div>
+      <div class="kicker">01 · 两套相反的底层游戏规则</div>
+      <h2>学校里的“高分剧本”，为什么在职场变成“被拿捏剧本”？</h2>
+      <div class="grid-2">
+        <div class="card red">
+          <div>
+            <div class="card-title">学校训练的：标准答案契约</div>
+            <ul>
+              <li><strong>等老师出题</strong>：只负责把上级交代的任务做到 95 分；</li>
+              <li><strong>严禁犯错</strong>：把“不挨批评”当成最高安全感；</li>
+              <li><strong>独自交卷</strong>：羞于谈钱，以为埋头苦干就会被发小红花；</li>
+              <li><strong>残酷结局</strong>：活越来越多、边界越来越薄、话语权越来越弱。</li>
+            </ul>
+          </div>
+        </div>
+        <div class="card gold">
+          <div>
+            <div class="card-title">老板与商业世界的：价值博弈契约</div>
+            <ul>
+              <li><strong>自己定义问题</strong>：在没有标准答案的灰度地带找商机；</li>
+              <li><strong>可控试错</strong>：允许 20% 试错成本，去博 80% 非线性回报；</li>
+              <li><strong>分利与杠杆</strong>：用组织、团队与现代智能工具放大产出；</li>
+              <li><strong>商业结局</strong>：掌握定价权，完成真正的阶层跃迁。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="slide-footer"><span>LeanEdge · 商业与阶层解剖</span><span>02 / 07</span></div>
+  </section>
+
+  <section class="slide">
+    <div>
+      <div class="kicker">02 · 财富与阶层的四级分配梯</div>
+      <h2>决定收入差距的不是努力程度，而是你在哪一层拿钱</h2>
+      <div>
+        <div class="tier"><span class="tier-tag">L4 卖系统与资产</span><span>老板/架构师层：把规则、品牌、渠道与工具做成脱离个人也能运转的印钞机。</span></div>
+        <div class="tier"><span class="tier-tag">L3 卖结果与分利</span><span>操盘手/管理层：扛住不确定性、带人拿结果、靠业务增量参与利润分配。</span></div>
+        <div class="tier low"><span class="tier-tag">L2 卖稀缺手艺</span><span>专业骨干层：凭硬技能拿高薪，但依然受限于“手停口停”的线性天花板。</span></div>
+        <div class="tier low"><span class="tier-tag">L1 卖时间与服从</span><span>听话执行层：最符合“好学生”标准，也是最先被新工具与低成本新人替代的一层。</span></div>
+      </div>
+      <div class="quote-box">时代加速：今天智能工具最先免费接管的，恰恰是“按标准答案写初稿、做汇总、听话执行”的 L1 苦力。</div>
+    </div>
+    <div class="slide-footer"><span>LeanEdge · 商业与阶层解剖</span><span>03 / 07</span></div>
+  </section>
+
+  <section class="slide">
+    <div>
+      <div class="kicker">03 · 老板识人的潜规则</div>
+      <h2>为什么老板嘴上夸“老实听话”，提拔的却是敢顶嘴的人？</h2>
+      <div class="grid-2">
+        <div class="card red">
+          <div>
+            <div class="card-title">老板对“听话执行者”的真实定位</div>
+            <p>听话、不提条件、加班不吭声的人，在老板账本里是<strong>性价比最高的“固定成本”</strong>——正因为你太好用、太稳定，老板反而舍不得把你挪出原来的苦力岗。</p>
+          </div>
+        </div>
+        <div class="card gold">
+          <div>
+            <div class="card-title">老板对“出题型干将”的真实定位</div>
+            <p>敢指出盲区、带着备选方案谈判、甚至敢明算利益账的人，证明他具备<strong>独立扛一摊业务的风险承受力</strong>——这种人只能靠分权和分利留住。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="slide-footer"><span>LeanEdge · 商业与阶层解剖</span><span>04 / 07</span></div>
+  </section>
+
+  <section class="slide">
+    <div>
+      <div class="kicker">04 · 二律背反与警惕</div>
+      <h2>破除“好学生思维” ≠ 变成油滑的投机分子</h2>
+      <div class="quote-box">千万别走极端：没有靠谱底盘的“老板思维”叫画大饼，没有博弈视野的“好学生思维”叫老黄牛。</div>
+      <div class="grid-2" style="margin-top: 20px;">
+        <div class="card">
+          <div>
+            <div class="card-title">保留好学生的“底盘资产”</div>
+            <p>极强的学习能力、对交付底线的敬畏、把一件事做深做透的靠谱口碑——这是赢得最初信任的入场券。</p>
+          </div>
+        </div>
+        <div class="card gold">
+          <div>
+            <div class="card-title">嫁接老板的“顶层视野”</div>
+            <p>在靠谱交付之上，刻意训练三件事：<strong>算投入产出账、敢为结果担责、懂得用系统与工具撬动十倍杠杆。</strong></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="slide-footer"><span>LeanEdge · 商业与阶层解剖</span><span>05 / 07</span></div>
+  </section>
+
+  <section class="slide">
+    <div>
+      <div class="kicker">05 · 明天上班就能用的 3 个跃迁动作</div>
+      <h2>从“被动等发卷”切换到“主动定规则”</h2>
+      <div class="grid-3">
+        <div class="card gold">
+          <div>
+            <div class="badge">动作 01</div>
+            <div class="card-title">带方案买单</div>
+            <p>绝不再空手问老板“这事怎么办”。永远带着 <strong>A/B 两套带成本与风险账的方案</strong>去让老板做选择题，抢占出题权。</p>
+          </div>
+        </div>
+        <div class="card gold">
+          <div>
+            <div class="badge">动作 02</div>
+            <div class="card-title">量化利益筹码</div>
+            <p>戒掉“干得好领导自然会看见”的幻想。每月把隐形付出翻译成<strong>省了多少钱、多赚了多少单、降低了多少风险</strong>的硬账本。</p>
+          </div>
+        </div>
+        <div class="card gold">
+          <div>
+            <div class="badge">动作 03</div>
+            <div class="card-title">把苦力变系统</div>
+            <p>凡是重复超过 3 次的杂活，立刻沉淀成 SOP、模板或交给 AI 开源技能接管，把省下的精力全部押注在核心博弈上。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="slide-footer"><span>LeanEdge · 商业与阶层解剖</span><span>06 / 07</span></div>
+  </section>
+
+  <section class="slide">
+    <div>
+      <div class="kicker">06 · 开源工具与灵魂自问</div>
+      <h2>你是在等别人发考卷，还是在写自己的游戏规则？</h2>
+      <div class="quote-box">如果在过去一年里，你加班最多、脾气最好、几乎从不拒绝额外任务，却依然没拿到核心话语权——你觉得是老板没看见你，还是你一直用错了游戏规则？</div>
+      <div class="card gold" style="margin-top: 20px;">
+        <div>
+          <div class="card-title">LeanEdge 开源管理与决策技能库（免费开源）</div>
+          <p>GitHub 地址：<strong>https://github.com/S370035760/LeanEdge-Management-Skills</strong></p>
+          <p>关注公众号 <strong>LeanEdge</strong>，后台回复固定关键词 <strong>【资料】</strong>，直达飞书资料总库免费领取全部高管实战 PPT 与零代码决策/沟通指令卡。</p>
+        </div>
+      </div>
+    </div>
+    <div class="slide-footer"><span>LeanEdge-Management-Skills · Open Source for Modern Leaders</span><span>07 / 07</span></div>
+  </section>
+</div>
+
+<div class="controls">
+  <button onclick="prev()">← 上一页</button>
+  <span class="counter" id="counter">1 / 7</span>
+  <button onclick="next()">下一页 →</button>
+  <button onclick="toggleFull()">全屏演示</button>
+</div>
+
+<script>
+  const slides = document.querySelectorAll('.slide');
+  let cur = 0;
+  function show(i) {
+    slides[cur].classList.remove('active');
+    cur = (i + slides.length) % slides.length;
+    slides[cur].classList.add('active');
+    document.getElementById('counter').textContent = `${cur + 1} / ${slides.length}`;
+  }
+  function next() { show(cur + 1); }
+  function prev() { show(cur - 1); }
+  function toggleFull() {
+    if (!document.fullscreenElement) document.documentElement.requestFullscreen();
+    else document.exitFullscreen();
+  }
+  document.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight' || e.key === ' ') next();
+    if (e.key === 'ArrowLeft') prev();
+  });
+</script>
+</body>
+</html>
