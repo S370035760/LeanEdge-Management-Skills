@@ -25,6 +25,7 @@
 | [`nlp-leadership-companion`](./skills/nlp-leadership-companion/) | NLP 理解层次 + 检定语言模式 + GROW 教练模型 | **陪伴型高管教练**：1对1绩效面谈预演、处理刺头/老油条员工、缓解管理者情绪内耗 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 | [`lean-a3-problem-solver`](./skills/lean-a3-problem-solver/) | 丰田精益生产（TPS）+ 5Why 根因分析 + 防呆设计 | **生产与业务问题诊断**：拒绝表面敷衍复盘，通过苏格拉底式 5Why 追问输出标准 A3 改善报告 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 | [`boss-framing-translator`](./skills/boss-framing-translator/) | 商业经营算账 + 向上管理博弈论 + A/B 拍板框架 | **破除“好学生汇报”陷阱**：30 秒把被动苦劳流水账重构为带 ROI 账本、止损红线与追问底牌的老板视角方案 | Agent Skill (`SKILL.md`) / 通用 Prompt |
+| [`team-ai-charter-builder`](./skills/team-ai-charter-builder/) | 组织边界治理 + 劳动合规风控 + 团队共创激励 | **破解“偷用AI被开除判赔”困局**：30 秒定制一页《团队红绿灯协同宪章》，兼顾商业保密与团队提效 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 
 ---
 

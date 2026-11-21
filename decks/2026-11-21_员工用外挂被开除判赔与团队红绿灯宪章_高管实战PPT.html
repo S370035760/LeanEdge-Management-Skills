@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LeanEdge 管理实战演示 | 员工用工具被开除法院判赔：团队协同红绿灯宪章</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #050B16; color: #F8FAFC; font-family: "PingFang SC", "Microsoft YaHei", -apple-system, sans-serif; overflow: hidden; height: 100vh; display: flex; flex-direction: column; }
+  .deck { flex: 1; display: flex; align-items: center; justify-content: center; padding: 32px; }
+  .slide {
+    display: none; width: 100%; max-width: 1120px; height: 630px;
+    background: linear-gradient(145deg, #081226 0%, #0D1B36 100%);
+    border: 1px solid rgba(212, 175, 55, 0.35); border-radius: 16px; padding: 50px 58px;
+    box-shadow: 0 24px 64px rgba(0,0,0,0.6); flex-direction: column; justify-content: space-between; position: relative; overflow: hidden;
+  }
+  .slide::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 5px; background: linear-gradient(90deg, #D4AF37, #F5E08E, #D4AF37); }
+  .slide.active { display: flex; animation: fadeIn 0.35s ease; }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+  .kicker { font-size: 13px; letter-spacing: 2.5px; color: #D4AF37; font-weight: 700; text-transform: uppercase; margin-bottom: 12px; }
+  h1 { font-size: 38px; line-height: 1.3; font-weight: 800; color: #FFFFFF; margin-bottom: 18px; }
+  h2 { font-size: 29px; line-height: 1.35; font-weight: 800; color: #FFFFFF; margin-bottom: 22px; }
+  .lead { font-size: 18.5px; line-height: 1.7; color: #CBD5E1; max-width: 900px; }
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; flex: 1; align-items: stretch; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; flex: 1; align-items: stretch; }
+  .card { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); border-radius: 12px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; }
+  .card.gold { border-color: rgba(212, 175, 55, 0.5); background: rgba(212, 175, 55, 0.06); }
+  .card.green { border-color: rgba(16, 185, 129, 0.5); background: rgba(16, 185, 129, 0.06); }
+  .card.red { border-color: rgba(239, 68, 68, 0.5); background: rgba(239, 68, 68, 0.06); }
+  .card-title { font-size: 18px; font-weight: 800; margin-bottom: 12px; color: #F8FAFC; }
+  .card.gold .card-title { color: #F5E08E; }
+  .card.green .card-title { color: #6EE7B7; }
+  .card.red .card-title { color: #FCA5A5; }
+  .card p, .card li { font-size: 15px; line-height: 1.65; color: #CBD5E1; margin-bottom: 8px; }
+  .card ul { padding-left: 18px; }
+  .badge { display: inline-block; padding: 3px 11px; border-radius: 20px; font-size: 12px; font-weight: 700; background: rgba(212, 175, 55, 0.18); color: #F5E08E; margin-bottom: 10px; }
+  .quote-box { border-left: 4px solid #D4AF37; background: rgba(212, 175, 55, 0.08); padding: 18px 22px; border-radius: 0 10px 10px 0; font-size: 18px; font-weight: 700; color: #FFFFFF; line-height: 1.65; margin-top: 14px; }
+  .slide-footer { display: flex; justify-content: space-between; align-items: center; padding-top: 16px; border-top: 1px solid rgba(255,255,255,0.08); font-size: 13px; color: #94A3B8; }
+  .controls { height: 56px; background: #081226; border-top: 1px solid rgba(212, 175, 55, 0.2); display: flex; align-items: center; justify-content: center; gap: 20px; }
+  button { background: rgba(212, 175, 55, 0.15); color: #F5E08E; border: 1px solid rgba(212, 175, 55, 0.45); padding: 7px 18px; border-radius: 8px; font-size: 14px; font-weight: 700; cursor: pointer; }
+  button:hover { background: #D4AF37; color: #081226; }
+  .counter { font-size: 14px; color: #CBD5E1; min-width: 80px; text-align: center; }
+</style>
+</head>
+<body>
+<div class="deck">
+  <section class="slide active">
+    <div>
+      <div class="kicker">LeanEdge · 2026年11月热搜判例 × 团队治理实战</div>
+      <h1>员工偷用工具提前干完活，被老板当场开除，<br>法院却判公司赔钱！</h1>
+      <p class="lead">从 2026 年 11 月冲上热搜的真实劳动判例，叠加 36氪 × 复旦《管理视野》“个人提效 30% vs 组织仅涨 5%”的残酷数据，拆解团队如何用《红绿灯协同宪章》兼顾安全、心态与战斗力。</p>
+      <div class="quote-box">核心真相：技术狂飙到了 2026 年，但很多老板的规矩还停在 2016 年。</div>
+    </div>
+    <div class="slide-footer"><span>公众号：LeanEdge · 物质低配，认知高配</span><span>按键盘 ← / → 键翻页</span></div>
+  </section>
+
+  <section class="slide">
+    <div>
+      <div class="kicker">01 · 热搜判例还原</div>
+      <h2>为什么法院不站在“防泄密”的公司这边？</h2>
+      <div class="grid-2">
+        <div class="card red">
+          <div>
+            <div class="card-title">事件经过（2026年11月热搜）</div>
+            <ul>
+              <li>员工在工作中使用第三方 AI 工具辅助完成任务，显著提升了产出速度；</li>
+              <li>公司以“违规使用外部工具、涉嫌泄密”构成严重违纪为由，直接单方解除劳动合同；</li>
+              <li><strong>法院终审判定：公司构成违法解约，须向员工支付赔偿金。</strong></li>
+            </ul>
+          </div>
+        </div>
+        <div class="card gold">
+          <div>
+            <div class="card-title">判决背后的管理死穴</div>
+            <ul>
+              <li>公司既没有事前制定清晰的 AI 使用边界与分级制度，也没有提供合规工具和培训；</li>
+              <li>事后拿含糊的“严重违纪”一刀切开人，在法律上站不住脚，在管理上是典型的懒政；</li>
+              <li><strong>管理失职的代价，不能由摸索提效的一线员工来背锅。</strong></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="slide-footer"><span>LeanEdge · 团队治理与领导力实战</span><span>02 / 07</span></div>
+  </section>
+
+  <section class="slide">
+    <div>
+      <div class="kicker">02 · 36氪 × 复旦《管理视野》残酷数据</div>
+      <h2>为什么个人提效 30%+，公司整体效能却只涨了 5%~10%？</h2>
+      <div class="grid-3">
+        <div class="card red">
+          <div>
+            <div class="badge">黑洞 01</div>
+            <div class="card-title">地下偷用（影子AI）</div>
+            <p>员工怕被说偷懒、怕被抓违纪、更怕效率高了被加活，宁可用私人手机偷偷用，绝不把高效工作流分享给同事。</p>
+          </div>
+        </div>
+        <div class="card red">
+          <div>
+            <div class="badge">黑洞 02</div>
+            <div class="card-title">旧规矩抓内鬼</div>
+            <p>管理层没有重构业务流程，却把精力花在装监控、禁软件、查聊天记录上，把团队心态彻底推向防御与对立。</p>
+          </div>
+        </div>
+        <div class="card red">
+          <div>
+            <div class="badge">黑洞 03</div>
+            <div class="card-title">上下游接口卡死</div>
+            <p>个人写方案快了 3 倍，但跨部门审批、无效周会和扯皮流程纹丝不动，局部提效全被组织摩擦抵消。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="slide-footer"><span>LeanEdge · 团队治理与领导力实战</span><span>03 / 07</span></div>
+  </section>
+
+  <section class="slide">
+    <div>
+      <div class="kicker">03 · 团队治理核心工具</div>
+      <h2>用一页《团队红绿灯协同宪章》，替代恐吓式禁令</h2>
+      <div class="grid-3">
+        <div class="card green">
+          <div>
+            <div class="badge">🟢 绿灯区</div>
+            <div class="card-title">鼓励放心用</div>
+            <p>行业资料检索、创意脑暴、SOP 框架起草、快速补齐陌生管理工具短板。<strong>公司明确鼓励并表扬共享者。</strong></p>
+          </div>
+        </div>
+        <div class="card gold">
+          <div>
+            <div class="badge">🟡 黄灯区</div>
+            <div class="card-title">脱敏后协同深思</div>
+            <p>周报提炼、项目异常复盘、高难度客户沟通预演。<strong>隐去真实姓名、厂名与具体底价后，放心协同推演。</strong></p>
+          </div>
+        </div>
+        <div class="card red">
+          <div>
+            <div class="badge">🔴 红灯区</div>
+            <div class="card-title">绝对安全底线</div>
+            <p>客户原始隐私、未公开财务底稿、核心研发图纸与源码。<strong>严禁上传外部公网，须走内网或离线本地模型。</strong></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="slide-footer"><span>LeanEdge · 团队治理与领导力实战</span><span>04 / 07</span></div>
+  </section>
+
+  <section class="slide">
+    <div>
+      <div class="kicker">04 · 从“怕抓包”到“工作带劲”</div>
+      <h2>AI 如何重塑职场心态、领导力与团队建设？</h2>
+      <div class="grid-2">
+        <div class="card gold">
+          <div>
+            <div class="card-title">对个体心态：物质低配，认知高配</div>
+            <ul>
+              <li>不再盲从 AI，而是用简单有趣的工具极速补齐过去缺失的知识短板；</li>
+              <li>把机械杂活外包，与工具协同做高阶深度思考，享受创造价值的爽感。</li>
+            </ul>
+          </div>
+        </div>
+        <div class="card gold">
+          <div>
+            <div class="card-title">对团队建设：每周 15 分钟“妙招共创会”</div>
+            <ul>
+              <li>不考核工具使用率，只奖励把个人提效妙招沉淀给全组复用的同事；</li>
+              <li>把省下的 25% 效能摩擦，真正转化为团队凝聚力与业务战斗力。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="slide-footer"><span>LeanEdge · 团队治理与领导力实战</span><span>05 / 07</span></div>
+  </section>
+
+  <section class="slide">
+    <div>
+      <div class="kicker">05 · 二律背反与边界平衡</div>
+      <h2>风控与创新的永恒张力：既不能裸奔，也不能窒息</h2>
+      <div class="quote-box">把门焊死确实不会进贼，但屋里的人也会因为缺氧先倒下；把门拆光确实通风，但核心家底很快就会被搬空。</div>
+      <div class="card" style="margin-top: 20px;">
+        <div>
+          <div class="card-title">顶级领导力的真正考题</div>
+          <p>平庸的管理者用“禁止”逃避制定规则的辛苦；成熟的领导者花 30 分钟划清三色红绿灯，既守住不可逆的商业底线，又给团队留出自由奔跑的安全快车道。</p>
+        </div>
+      </div>
+    </div>
+    <div class="slide-footer"><span>LeanEdge · 团队治理与领导力实战</span><span>06 / 07</span></div>
+  </section>
+
+  <section class="slide">
+    <div>
+      <div class="kicker">06 · 本期专属开源技能与资料获取</div>
+      <h2>30 秒生成属于你们团队的《红绿灯协同宪章》</h2>
+      <div class="card gold">
+        <div>
+          <div class="card-title">本期专属开源技能：team-ai-charter-builder</div>
+          <p>团队红绿灯协同宪章生成器：https://github.com/S370035760/LeanEdge-Management-Skills/tree/main/skills/team-ai-charter-builder</p>
+          <p style="margin-top: 10px;">关注公众号 <strong>LeanEdge</strong>，后台回复关键词 <strong>【资料】</strong>，免费获取飞书资料总库链接（含本套 7 页交互式实战 PPT 与零代码通用指令）。</p>
+        </div>
+      </div>
+    </div>
+    <div class="slide-footer"><span>LeanEdge · 简单、有趣、有价值 —— 物质低配，认知高配</span><span>07 / 07</span></div>
+  </section>
+</div>
+
+<div class="controls">
+  <button onclick="prev()">← 上一页</button>
+  <span class="counter" id="counter">1 / 7</span>
+  <button onclick="next()">下一页 →</button>
+  <button onclick="toggleFull()">全屏演示</button>
+</div>
+
+<script>
+  const slides = document.querySelectorAll('.slide');
+  let cur = 0;
+  function show(i) {
+    slides[cur].classList.remove('active');
+    cur = (i + slides.length) % slides.length;
+    slides[cur].classList.add('active');
+    document.getElementById('counter').textContent = `${cur + 1} / ${slides.length}`;
+  }
+  function next() { show(cur + 1); }
+  function prev() { show(cur - 1); }
+  function toggleFull() {
+    if (!document.fullscreenElement) document.documentElement.requestFullscreen();
+    else document.exitFullscreen();
+  }
+  document.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight' || e.key === ' ') next();
+    if (e.key === 'ArrowLeft') prev();
+  });
+</script>
+</body>
+</html>
