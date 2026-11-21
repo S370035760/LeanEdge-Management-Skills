@@ -27,6 +27,7 @@
 | [`boss-framing-translator`](./skills/boss-framing-translator/) | 商业经营算账 + 向上管理博弈论 + A/B 拍板框架 | **破除“好学生汇报”陷阱**：30 秒把被动苦劳流水账重构为带 ROI 账本、止损红线与追问底牌的老板视角方案 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 | [`team-ai-charter-builder`](./skills/team-ai-charter-builder/) | 组织边界治理 + 劳动合规风控 + 团队共创激励 | **破解“偷用AI被开除判赔”困局**：30 秒定制一页《团队红绿灯协同宪章》，兼顾商业保密与团队提效 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 | [`workslop-dehydrator`](./skills/workslop-dehydrator/) | 信息经济学信号理论 + 认知负荷心理学 + 3-2-1 极简压缩 | **根治“精致工作废品（Workslop）”垃圾税**：30 秒测出文档含水率，榨干为 200 字内硬核决策卡片 | Agent Skill (`SKILL.md`) / 通用 Prompt |
+| [`delegation-boundary-card`](./skills/delegation-boundary-card/) | 任务式指挥 + 委托代理 + 借鉴开源项目 Agent Autoloop 的请示机制 | **终结“事事请示”与“你看着办”**：一页纸写清自己办 / 办完告知 / 必须请示三层边界，附带选项的标准请示卡与熔断规则 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 
 ---
 
