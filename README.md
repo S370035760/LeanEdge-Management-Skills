@@ -32,6 +32,8 @@
 | [`courageous-review-spar`](./skills/courageous-review-spar/) | 《彻底坦诚》框架 + FBI 战术共情 + 咨询式角色扮演排练 | **攻克年底低绩效面谈硬仗**：进会议室前花 10 分钟跟 AI 预演老员工反扑并打分改话术，生成一页纸底牌与 90 天翻盘契约 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 | [`cross-dept-ally-builder`](./skills/cross-dept-ally-builder/) | 博弈论激励相容 + 《非职权影响力》职场货币交换 + 透明升级机制 | **破除跨部门推诿与部门墙**：开口前 10 分钟透视平行部门账本、模拟对练“走流程”推诿话术，生成共赢提案卡与升级预案 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 | [`upward-tradeoff-navigator`](./skills/upward-tradeoff-navigator/) | 经济学机会成本 + 系统动力学资源瓶颈 + 《精要主义》取舍原则 | **中层体面向老板说“不”**：老板临时加急或朝令夕改时，10 分钟降温算账、对练高压老板，生成 A/B 优先级置换回复与留痕话术 | Agent Skill (`SKILL.md`) / 通用 Prompt |
+| [`first-90-days-landing`](./skills/first-90-days-landing/) | 组织权力动力学 + 差序格局 + 《最初90天》速赢着陆法 | **避免空降主管烧错“三把火”**：10 分钟摸清隐形山头、对练老副手泼冷水，生成前 90 天速赢着陆卡 | Agent Skill (`SKILL.md`) / 通用 Prompt |
+| [`high-impact-meeting-reset`](./skills/high-impact-meeting-reset/) | 帕金森定律 + 异步红绿灯协作 + 《深度工作》时间保护 | **把两小时流水账周会砍到 30 分钟**：会前 1 分钟榨干周报生成红绿灯卡，只攻红灯卡点与拍板闭环 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 
 ---
 
