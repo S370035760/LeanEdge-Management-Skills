@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LeanEdge 咨询实战 PPT | 向上说“不”：把“能不能做”变成“先保哪一个”</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #F4F7FB; color: #0F172A; font-family: "PingFang SC", "Microsoft YaHei", sans-serif; height: 100vh; overflow: hidden; display: flex; flex-direction: column; }
+  .deck { flex: 1; position: relative; }
+  .slide { position: absolute; inset: 0; padding: 6vh 8vw; display: none; flex-direction: column; justify-content: center; gap: 2.2vh; }
+  .slide.active { display: flex; animation: fade .35s ease; }
+  @keyframes fade { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  .kicker { color: #1E3A8A; letter-spacing: .22em; font-size: 1.6vh; font-weight: 800; }
+  h1 { font-size: 5vh; line-height: 1.3; color: #0F172A; } h2 { font-size: 3.9vh; color: #13294B; }
+  p, li { font-size: 2.3vh; line-height: 1.7; color: #334155; }
+  ul { padding-left: 1.4em; }
+  .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.8vw; }
+  .grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.4vw; }
+  .card { background: #FFFFFF; border: 1.5px solid #CBD5E1; border-radius: 14px; padding: 2.4vh 1.5vw; box-shadow: 0 6px 20px rgba(15,23,42,.05); }
+  .card h3 { font-size: 2.35vh; color: #13294B; margin-bottom: 1vh; }
+  .bad { border-color: #FCA5A5; background: #FEF2F2; } .bad h3 { color: #B91C1C; }
+  .warn { border-color: #FCD34D; background: #FFFBEB; } .warn h3 { color: #B45309; }
+  .good { border-color: #6EE7B7; background: #ECFDF5; } .good h3 { color: #047857; }
+  .quote { border-left: 5px solid #13294B; padding: 1.6vh 1.8vw; background: #E2E8F0; border-radius: 0 10px 10px 0; font-size: 2.3vh; color: #0F172A; font-weight: 600; }
+  .nav { height: 7vh; background: #13294B; color: #E2E8F0; display: flex; align-items: center; justify-content: space-between; padding: 0 4vw; font-size: 1.8vh; }
+  .nav button { background: none; border: 1px solid #D4AF37; color: #F5E08E; padding: .7vh 1.5vw; border-radius: 8px; cursor: pointer; font-size: 1.7vh; margin-left: .6vw; }
+</style>
+</head>
+<body>
+<div class="deck">
+  <section class="slide active">
+    <div class="kicker">LEANEDGE · 咨询实战工作坊</div>
+    <h1>为什么越听话、永远秒回“收到”的中层<br>越容易把团队带垮？</h1>
+    <p>拒绝老板不靠硬刚，靠的是把“能不能做”变成“先砍哪一个”。</p>
+  </section>
+  <section class="slide">
+    <div class="kicker">01 · 三种最蠢接单死法</div>
+    <h2>无底线接单，是在把老板的冲动转嫁成团队的灾难</h2>
+    <div class="grid3">
+      <div class="card bad"><h3>1. 永远秒回“收到”</h3><p>团队周末无意义通宵，原有重点项目全线延期，两头挨骂。</p></div>
+      <div class="card warn"><h3>2. 上头硬刚“做不了”</h3><p>老板瞬间贴上推诿、不配合的标签，失去信任。</p></div>
+      <div class="card bad"><h3>3. 当面答应背后骂</h3><p>在老板面前装乖，回组骂老板瞎指挥，威信彻底崩盘。</p></div>
+    </div>
+  </section>
+  <section class="slide">
+    <div class="kicker">02 · “条件式答应”四步法</div>
+    <h2>用机会成本对话，而不是用情绪对抗</h2>
+    <div class="grid4">
+      <div class="card"><h3>1. 先接住方向</h3><p>肯定新任务的价值，站在同一战线。</p></div>
+      <div class="card"><h3>2. 摊开资源账</h3><p>客观摆出当前 2 件核心要事，不哭穷。</p></div>
+      <div class="card good"><h3>3. 递上置换菜单</h3><p>给出 A/B 两个方案，请老板选先保哪一个。</p></div>
+      <div class="card"><h3>4. 一句话留痕</h3><p>书面确认调整后的节点，杜绝事后扯皮。</p></div>
+    </div>
+  </section>
+  <section class="slide">
+    <div class="kicker">03 · 咨询实战闯关</div>
+    <h2>周五 5 点老板突袭要竞品全套方案，下周一交，你怎么回？</h2>
+    <div class="grid3">
+      <div class="card bad"><h3>A. 秒回收到硬扛</h3><p>全组周末通宵，结果下周大客户上线出严重 Bug。</p></div>
+      <div class="card warn"><h3>B. 直接回复做不了</h3><p>老板当场发火，觉得你遇到急事就往外推。</p></div>
+      <div class="card good"><h3>C. 先交1页结论 vs 顺延大客户</h3><p>递上 A/B 选择题并推荐 A，既稳住老板又护住团队。</p></div>
+    </div>
+  </section>
+  <section class="slide">
+    <div class="kicker">04 · 10 秒性质判断</div>
+    <h2>分清生死急活与常规加码</h2>
+    <div class="grid3">
+      <div class="card bad"><h3>生死突发战机</h3><p>立刻冲锋扛旗，事后再复盘补调休，绝不讨价还价。</p></div>
+      <div class="card"><h3>能拆 20% 极简版</h3><p>周一先交 1 页核心结论探方向，方向对了再投人力。</p></div>
+      <div class="card good"><h3>必须全量投入</h3><p>亮出置换菜单请老板定优先级，拍板后书面留痕。</p></div>
+    </div>
+  </section>
+  <section class="slide">
+    <div class="kicker">05 · 二律背反提醒</div>
+    <h2>有战功垫底叫专业，没产出垫底叫矫情</h2>
+    <div class="quote">别把“向上置换”当成偷懒挡箭牌。只有当老板知道你平时全力拿结果、关键时刻敢扛旗，你递出去的 A/B 置换菜单才真正有分量。</div>
+  </section>
+  <section class="slide">
+    <div class="kicker">06 · AI 幕后情绪缓冲与向上参谋</div>
+    <h2>发微信前花 10 分钟降温、算账、演两遍</h2>
+    <ul>
+      <li>第一关：把想骂人的吐槽倒给 AI，洗成客观机会成本账本</li>
+      <li>第二关：AI 扮演高压老板追问“两个我都要”，实战对练</li>
+      <li>第三关：生成可直接发送的 3 句话置换模板与留痕确认单</li>
+    </ul>
+    <p style="color:#1E3A8A;font-weight:700">开源技能：upward-tradeoff-navigator · 延伸阅读：《精要主义》</p>
+  </section>
+</div>
+<div class="nav"><span>LeanEdge · 物质低配，认知高配</span><span><span id="pg">1 / 7</span><button onclick="go(-1)">上一页</button><button onclick="go(1)">下一页</button></span></div>
+<script>
+  const s = document.querySelectorAll('.slide'); let i = 0;
+  function go(d) { s[i].classList.remove('active'); i = Math.min(s.length - 1, Math.max(0, i + d)); s[i].classList.add('active'); document.getElementById('pg').textContent = (i + 1) + ' / ' + s.length; }
+  document.addEventListener('keydown', e => { if (['ArrowRight', ' ', 'PageDown'].includes(e.key)) go(1); if (['ArrowLeft', 'PageUp'].includes(e.key)) go(-1); });
+</script>
+</body>
+</html>

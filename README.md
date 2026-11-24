@@ -31,6 +31,7 @@
 | [`doer-to-leader-coach`](./skills/doer-to-leader-coach/) | 咨询公司案例工作坊 + 角色扮演陪练 + 《From Doer to Leader》30天转型法 | **戒掉“算了放着我来”的保姆式管理**：10 分钟用自己手头的真实业务跟 AI 对练 3 关，把静态管理图变成明天就能用的带人能力 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 | [`courageous-review-spar`](./skills/courageous-review-spar/) | 《彻底坦诚》框架 + FBI 战术共情 + 咨询式角色扮演排练 | **攻克年底低绩效面谈硬仗**：进会议室前花 10 分钟跟 AI 预演老员工反扑并打分改话术，生成一页纸底牌与 90 天翻盘契约 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 | [`cross-dept-ally-builder`](./skills/cross-dept-ally-builder/) | 博弈论激励相容 + 《非职权影响力》职场货币交换 + 透明升级机制 | **破除跨部门推诿与部门墙**：开口前 10 分钟透视平行部门账本、模拟对练“走流程”推诿话术，生成共赢提案卡与升级预案 | Agent Skill (`SKILL.md`) / 通用 Prompt |
+| [`upward-tradeoff-navigator`](./skills/upward-tradeoff-navigator/) | 经济学机会成本 + 系统动力学资源瓶颈 + 《精要主义》取舍原则 | **中层体面向老板说“不”**：老板临时加急或朝令夕改时，10 分钟降温算账、对练高压老板，生成 A/B 优先级置换回复与留痕话术 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 
 ---
 
