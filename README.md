@@ -34,6 +34,8 @@
 | [`upward-tradeoff-navigator`](./skills/upward-tradeoff-navigator/) | 经济学机会成本 + 系统动力学资源瓶颈 + 《精要主义》取舍原则 | **中层体面向老板说“不”**：老板临时加急或朝令夕改时，10 分钟降温算账、对练高压老板，生成 A/B 优先级置换回复与留痕话术 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 | [`first-90-days-landing`](./skills/first-90-days-landing/) | 组织权力动力学 + 差序格局 + 《最初90天》速赢着陆法 | **避免空降主管烧错“三把火”**：10 分钟摸清隐形山头、对练老副手泼冷水，生成前 90 天速赢着陆卡 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 | [`high-impact-meeting-reset`](./skills/high-impact-meeting-reset/) | 帕金森定律 + 异步红绿灯协作 + 《深度工作》时间保护 | **把两小时流水账周会砍到 30 分钟**：会前 1 分钟榨干周报生成红绿灯卡，只攻红灯卡点与拍板闭环 | Agent Skill (`SKILL.md`) / 通用 Prompt |
+| [`retention-radar-coach`](./skills/retention-radar-coach/) | 自我决定理论（SDT）+ 离职预警雷达 + 季度留任访谈 | **提前 3 个月守住核心骨干**：扫描 6 大静默滑坡信号，模拟递辞职信探真因对练，生成季度《留任访谈五问卡》 | Agent Skill (`SKILL.md`) / 通用 Prompt |
+| [`star-interview-xray`](./skills/star-interview-xray/) | 信息不对称柠檬市场 + 行为事件四层追问 + 15分钟微作业 | **面试防“面霸”识人利器**：30 秒扫描简历包装水分，生成 4 层连环 X 光追问与真实业务微测试题 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 
 ---
 
