@@ -39,6 +39,7 @@
 | [`comp-equity-designer`](./skills/comp-equity-designer/) | 博弈论机制设计 + 激励相容原理 + 华为分钱三权分立哲学 | **破解新老员工薪酬倒挂内耗**：诊断骨干替代成本与军心外溢，老骨干当面质问模拟对练，生成向上申报调薪《ROI商业算账单》 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 | [`bad-news-framing-coach`](./skills/bad-news-framing-coach/) | 危机公关心理学 + 归因理论 + 结构思考力金字塔原理 | **项目延期与坏消息向上汇报**：克服瞒报甩锅陷阱，高压老板拍桌模拟对练，生成带止损底线与A/B方案的《1页纸破局决策单》 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 | [`blameless-postmortem-coach`](./skills/blameless-postmortem-coach/) | 《黑匣子思维》开环纠偏 + 心理安全感 + 公正文化 (Just Culture) | **终结“复盘变批斗会”死循环**：开场词指责排雷、换人测试分流、防御甩锅对练，生成带硬核防呆动作的《一页纸无指责复盘纠偏单》 | Agent Skill (`SKILL.md`) / 通用 Prompt |
+| [`productive-conflict-coach`](./skills/productive-conflict-coach/) | 《团队协作的五大障碍》建设性冲突 + 群体思维反制 + “不同意但承诺” | **破除“一团和气、会后敷衍”的伪和谐**：会议开场词排雷、礼貌敷衍骨干对练、10秒真假共识分流，生成《真共识承诺与异议记录卡》 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 
 ---
 
