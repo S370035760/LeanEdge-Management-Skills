@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LeanEdge 咨询实战 PPT | 无指责复盘与公正文化</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #F4F7FB; color: #0F172A; font-family: "PingFang SC", "Microsoft YaHei", sans-serif; height: 100vh; overflow: hidden; display: flex; flex-direction: column; }
+  .deck { flex: 1; position: relative; }
+  .slide { position: absolute; inset: 0; padding: 6vh 8vw; display: none; flex-direction: column; justify-content: center; gap: 2.2vh; }
+  .slide.active { display: flex; animation: fade .35s ease; }
+  @keyframes fade { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  .kicker { color: #1E3A8A; letter-spacing: .22em; font-size: 1.6vh; font-weight: 800; }
+  h1 { font-size: 5vh; line-height: 1.3; color: #0F172A; } h2 { font-size: 3.9vh; color: #13294B; }
+  p, li { font-size: 2.3vh; line-height: 1.7; color: #334155; }
+  ul { padding-left: 1.4em; }
+  .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.8vw; }
+  .grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.4vw; }
+  .card { background: #FFFFFF; border: 1.5px solid #CBD5E1; border-radius: 14px; padding: 2.4vh 1.5vw; box-shadow: 0 6px 20px rgba(15,23,42,.05); }
+  .card h3 { font-size: 2.35vh; color: #13294B; margin-bottom: 1vh; }
+  .bad { border-color: #FCA5A5; background: #FEF2F2; } .bad h3 { color: #B91C1C; }
+  .warn { border-color: #FCD34D; background: #FFFBEB; } .warn h3 { color: #B45309; }
+  .good { border-color: #6EE7B7; background: #ECFDF5; } .good h3 { color: #047857; }
+  .quote { border-left: 5px solid #13294B; padding: 1.6vh 1.8vw; background: #E2E8F0; border-radius: 0 10px 10px 0; font-size: 2.3vh; color: #0F172A; font-weight: 600; }
+  .nav { height: 7vh; background: #13294B; color: #E2E8F0; display: flex; align-items: center; justify-content: space-between; padding: 0 4vw; font-size: 1.8vh; }
+  .nav button { background: none; border: 1px solid #D4AF37; color: #F5E08E; padding: .7vh 1.5vw; border-radius: 8px; cursor: pointer; font-size: 1.7vh; margin-left: .6vw; }
+</style>
+</head>
+<body>
+<div class="deck">
+  <section class="slide active">
+    <div class="kicker">LEANEDGE · 咨询实战工作坊</div>
+    <h1>当众追责开完复盘会那天<br>我才懂为什么团队再也不报真风险</h1>
+    <p>表面人人低头认错，会后全员忙着做免责留痕，真正的系统漏洞一个没修。</p>
+  </section>
+  <section class="slide">
+    <div class="kicker">01 · 追责批斗会的隐性代价</div>
+    <h2>抓了替罪羊，团队立刻进入“免责自保模式”</h2>
+    <div class="grid3">
+      <div class="card bad"><h3>1. 小隐患全面隐身</h3><p>一旦说真话就要背锅，一线人员只会把异常捂到盖不住为止。</p></div>
+      <div class="card warn"><h3>2. 全员做免责留痕</h3><p>精力全花在抄送邮件、留聊天截图证明“不是我的错”，协作成本翻倍。</p></div>
+      <div class="card bad"><h3>3. 漏洞在原地复发</h3><p>用“加强责任心”代替流程防呆，换一个人照样踩进同一个坑。</p></div>
+    </div>
+  </section>
+  <section class="slide">
+    <div class="kicker">02 · 咨询案例闯关</div>
+    <h2>系统深夜误发导致客诉，复盘会上骨干互相推诿，怎么接？</h2>
+    <div class="grid3">
+      <div class="card bad"><h3>A. 当场点名罚绩效</h3><p>全员瞬间闭嘴认错，下周起没人再敢接手高风险改造任务。</p></div>
+      <div class="card warn"><h3>B. 顺着追问谁先改需求</h3><p>会议变成聊天记录举证大战，两个小时过去真因毫无进展。</p></div>
+      <div class="card good"><h3>C. 换人测试 + 锁系统断点</h3><p>先定调免除诚实失误惩罚，追问为何门禁未拦截临时变更，30分钟落地防呆。</p></div>
+    </div>
+  </section>
+  <section class="slide">
+    <div class="kicker">03 · 10 秒公正文化分流法</div>
+    <h2>开场前三问，把“人品问责”与“系统纠偏”彻底切开</h2>
+    <div class="grid4">
+      <div class="card bad"><h3>1. 蓄意越线？</h3><p>故意瞒报或绕开红线，直接走绩效与纪律通道。</p></div>
+      <div class="card good"><h3>2. 换人也会犯？</h3><p>同等资历在当时条件下也会犯，100% 是系统漏洞。</p></div>
+      <div class="card warn"><h3>3. 能力缺口？</h3><p>非系统普遍坑，则补齐专项带教与双人复核。</p></div>
+      <div class="card"><h3>4. 落地防呆</h3><p>把“下次注意”改成自动校验与权限熔断。</p></div>
+    </div>
+  </section>
+  <section class="slide">
+    <div class="kicker">04 · 二律背反提醒</div>
+    <h2>无指责复盘绝不是“无底线和稀泥”</h2>
+    <div class="quote">
+      “心理安全感保护的是诚实的系统性失误与主动暴露风险；蓄意隐瞒、故意绕过已知红线或屡教不改的敷衍，必须坚决问责。把诚实失误留给系统改，把越线违规交给制度罚。”
+    </div>
+  </section>
+  <section class="slide">
+    <div class="kicker">05 · 《黑匣子思维》开环纠偏</div>
+    <h2>为什么航空业越飞越安全？因为每架黑匣子都不用于“批斗机长”</h2>
+    <div class="grid3">
+      <div class="card good"><h3>开环学习系统</h3><p>把每一次异常和险情当成珍贵情报，公开共享给全组织加固。</p></div>
+      <div class="card bad"><h3>闭环惩罚文化</h3><p>惩罚曝光错误的人，逼迫团队把真实故障埋进地下。</p></div>
+      <div class="card"><h3>3 项可验收动作</h3><p>ACT-01 变更双签冻结；ACT-02 灰度自动卡点；ACT-03 公正边界声明。</p></div>
+    </div>
+  </section>
+  <section class="slide">
+    <div class="kicker">06 · 专属开源武器</div>
+    <h2>blameless-postmortem-coach 技能</h2>
+    <p>开源地址：https://github.com/S370035760/LeanEdge-Management-Skills/tree/main/skills/blameless-postmortem-coach</p>
+    <ul>
+      <li>第一关：复盘开场词指责排雷与公正文化换人测试；</li>
+      <li>第二关：防御甩锅骨干模拟对练与心理安全感纠偏打分；</li>
+      <li>第三关：一键输出含 ACT-01~ACT-03 的《一页纸无指责复盘纠偏单》。</li>
+    </ul>
+  </section>
+</div>
+<div class="nav">
+  <div>LeanEdge 咨询实战 PPT · 左右方向键翻页</div>
+  <div>
+    <button onclick="go(-1)">上一页</button>
+    <button onclick="go(1)">下一页</button>
+  </div>
+</div>
+<script>
+  let cur = 0;
+  const s = document.querySelectorAll('.slide');
+  function go(d) {
+    s[cur].classList.remove('active');
+    cur = (cur + d + s.length) % s.length;
+    s[cur].classList.add('active');
+  }
+  window.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight' || e.key === ' ') go(1);
+    if (e.key === 'ArrowLeft') go(-1);
+  });
+</script>
+</body>
+</html>
