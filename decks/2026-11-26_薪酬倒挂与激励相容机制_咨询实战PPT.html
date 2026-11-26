@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LeanEdge 咨询实战 PPT | 团队薪酬倒挂与博弈论激励机制</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #F4F7FB; color: #0F172A; font-family: "PingFang SC", "Microsoft YaHei", sans-serif; height: 100vh; overflow: hidden; display: flex; flex-direction: column; }
+  .deck { flex: 1; position: relative; }
+  .slide { position: absolute; inset: 0; padding: 6vh 8vw; display: none; flex-direction: column; justify-content: center; gap: 2.2vh; }
+  .slide.active { display: flex; animation: fade .35s ease; }
+  @keyframes fade { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  .kicker { color: #1E3A8A; letter-spacing: .22em; font-size: 1.6vh; font-weight: 800; }
+  h1 { font-size: 5vh; line-height: 1.3; color: #0F172A; } h2 { font-size: 3.9vh; color: #13294B; }
+  p, li { font-size: 2.3vh; line-height: 1.7; color: #334155; }
+  ul { padding-left: 1.4em; }
+  .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.8vw; }
+  .grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.4vw; }
+  .card { background: #FFFFFF; border: 1.5px solid #CBD5E1; border-radius: 14px; padding: 2.4vh 1.5vw; box-shadow: 0 6px 20px rgba(15,23,42,.05); }
+  .card h3 { font-size: 2.35vh; color: #13294B; margin-bottom: 1vh; }
+  .bad { border-color: #FCA5A5; background: #FEF2F2; } .bad h3 { color: #B91C1C; }
+  .warn { border-color: #FCD34D; background: #FFFBEB; } .warn h3 { color: #B45309; }
+  .good { border-color: #6EE7B7; background: #ECFDF5; } .good h3 { color: #047857; }
+  .quote { border-left: 5px solid #13294B; padding: 1.6vh 1.8vw; background: #E2E8F0; border-radius: 0 10px 10px 0; font-size: 2.3vh; color: #0F172A; font-weight: 600; }
+  .nav { height: 7vh; background: #13294B; color: #E2E8F0; display: flex; align-items: center; justify-content: space-between; padding: 0 4vw; font-size: 1.8vh; }
+  .nav button { background: none; border: 1px solid #D4AF37; color: #F5E08E; padding: .7vh 1.5vw; border-radius: 8px; cursor: pointer; font-size: 1.7vh; margin-left: .6vw; }
+</style>
+</head>
+<body>
+<div class="deck">
+  <section class="slide active">
+    <div class="kicker">LEANEDGE · 咨询实战工作坊</div>
+    <h1>新员工工资倒挂老骨干？<br>解决团队薪酬内耗，华为只用这三招</h1>
+    <p>给老员工补薪不是施舍，而是给全组立下一根看得到的军心柱。</p>
+  </section>
+  <section class="slide">
+    <div class="kicker">01 · 薪酬倒挂引爆的三大内耗</div>
+    <h2>倒挂不是道德问题，是市场溢价与内部惯性的物理碰撞</h2>
+    <div class="grid3">
+      <div class="card bad"><h3>1. 隐蔽怠工退化</h3><p>老骨干心寒“多干像个傻子”，主动收起责任心，退化为打卡机器人。</p></div>
+      <div class="card warn"><h3>2. 隐形知识封锁</h3><p>防着新人“教会徒弟饿死师傅”，核心业务关系与踩坑经验彻底断档。</p></div>
+      <div class="card bad"><h3>3. 恶性跳槽循环</h3><p>倒挂逼走能打的老骨干，公司重新招聘需再溢价30%，陷入死循环。</p></div>
+    </div>
+  </section>
+  <section class="slide">
+    <div class="kicker">02 · 华为破除倒挂的“三权分立”</div>
+    <h2>任正非分钱哲学：岗位、能力与贡献分离</h2>
+    <div class="grid3">
+      <div class="card good"><h3>1. 岗位基准对齐</h3><p>打破死板司龄论，新老员工统一放进同一坐标系定级。</p></div>
+      <div class="card good"><h3>2. 设立调薪蓄水池</h3><p>留出专项校准预算，专款专用对冲外部市场通胀溢价。</p></div>
+      <div class="card good"><h3>3. 增责名正言顺</h3><p>补薪必伴随加任导师/攻坚职责，让团队心服口服堵住闲话。</p></div>
+    </div>
+  </section>
+  <section class="slide">
+    <div class="kicker">03 · 咨询实战闯关</div>
+    <h2>老骨干发现新员工薪水高5000找你发难，怎么接？</h2>
+    <div class="grid3">
+      <div class="card bad"><h3>A. 拿薪酬保密堵嘴</h3><p>官腔压人毫无用处，甚至激化劳资对立，老骨干当场死心投简历。</p></div>
+      <div class="card warn"><h3>B. 空头许诺年底补</h3><p>画空头大饼，年底兑现不了彻底反目，变成职场死仇。</p></div>
+      <div class="card good"><h3>C. 正视功劳 + 增责对冲</h3><p>承认差距，亮出调薪申报底牌，绑定新战区职责名正言顺搞定名利双收。</p></div>
+    </div>
+  </section>
+  <section class="slide">
+    <div class="kicker">04 · 10 秒干预决策树</div>
+    <h2>分流混日子人员，全力保住核心战力</h2>
+    <div class="grid3">
+      <div class="card bad"><h3>混日子 / 技能已过时</h3><p>绝不搞无原则普调，划定90天技能升级考核，不合格和平分流。</p></div>
+      <div class="card good"><h3>不可替代的核心骨干</h3><p>绝不装聋作哑：向上算换人成本账，对外增责，对内立下翻盘契约。</p></div>
+      <div class="card"><h3>新老搭配模式</h3><p>老骨干出经验架构，新人出精力体力，利益捆绑联合打粮。</p></div>
+    </div>
+  </section>
+  <section class="slide">
+    <div class="kicker">05 · 二律背反提醒</div>
+    <h2>管理底线：绝不把“资历”当成加薪的唯一筹码</h2>
+    <div class="quote">
+      “如果老员工仅仅因为司龄长就无条件享受顶格高薪，团队将陷入官僚主义死水；真正的激励相容，是让最能打仗、创造最多增量价值的人拿到最体面的回报。”
+    </div>
+  </section>
+  <section class="slide">
+    <div class="kicker">06 · 专属开源武器</div>
+    <h2>comp-equity-designer 技能</h2>
+    <p>开源地址：https://github.com/S370035760/LeanEdge-Management-Skills/tree/main/skills/comp-equity-designer</p>
+    <ul>
+      <li>第一关：骨干替代成本与军心外溢诊断；</li>
+      <li>第二关：老骨干当面质问模拟对练与高分改写；</li>
+      <li>第三关：一键生成向上汇报《调薪 ROI 商业算账单》。</li>
+    </ul>
+  </section>
+</div>
+<div class="nav">
+  <div>LeanEdge 咨询实战 PPT · 左右方向键翻页</div>
+  <div>
+    <button onclick="go(-1)">上一页</button>
+    <button onclick="go(1)">下一页</button>
+  </div>
+</div>
+<script>
+  let cur = 0;
+  const s = document.querySelectorAll('.slide');
+  function go(d) {
+    s[cur].classList.remove('active');
+    cur = (cur + d + s.length) % s.length;
+    s[cur].classList.add('active');
+  }
+  window.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight' || e.key === ' ') go(1);
+    if (e.key === 'ArrowLeft') go(-1);
+  });
+</script>
+</body>
+</html>
