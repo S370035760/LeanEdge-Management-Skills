@@ -36,6 +36,7 @@
 | [`high-impact-meeting-reset`](./skills/high-impact-meeting-reset/) | 帕金森定律 + 异步红绿灯协作 + 《深度工作》时间保护 | **把两小时流水账周会砍到 30 分钟**：会前 1 分钟榨干周报生成红绿灯卡，只攻红灯卡点与拍板闭环 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 | [`retention-radar-coach`](./skills/retention-radar-coach/) | 自我决定理论（SDT）+ 离职预警雷达 + 季度留任访谈 | **提前 3 个月守住核心骨干**：扫描 6 大静默滑坡信号，模拟递辞职信探真因对练，生成季度《留任访谈五问卡》 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 | [`star-interview-xray`](./skills/star-interview-xray/) | 信息不对称柠檬市场 + 行为事件四层追问 + 15分钟微作业 | **面试防“面霸”识人利器**：30 秒扫描简历包装水分，生成 4 层连环 X 光追问与真实业务微测试题 | Agent Skill (`SKILL.md`) / 通用 Prompt |
+| [`comp-equity-designer`](./skills/comp-equity-designer/) | 博弈论机制设计 + 激励相容原理 + 华为分钱三权分立哲学 | **破解新老员工薪酬倒挂内耗**：诊断骨干替代成本与军心外溢，老骨干当面质问模拟对练，生成向上申报调薪《ROI商业算账单》 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 
 ---
 
