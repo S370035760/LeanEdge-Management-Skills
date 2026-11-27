@@ -17,6 +17,19 @@
 
 ---
 
+## 仓库目录结构
+
+```text
+LeanEdge-Management-Skills/
+├── skills/          # 23+ 开源 AI 管理与领导力技能（每个含 SKILL.md + 通用 PROMPT_UNIVERSAL.md）
+├── decks/           # 21+ 份高管咨询实战交互式 HTML PPT（下载后浏览器直接打开演示）
+├── visuals/         # 2× Retina 手机超清管理思维导图 / 因果循环图 / 10 秒决策流程图
+├── LICENSE          # MIT 开源协议
+└── README.md        # 技能与资料总索引（持续随公众号文章同步更新）
+```
+
+---
+
 ## 开源技能目录（持续更新）
 
 | 技能 ID | 蒸馏源头 | 核心解决场景 | 适用形态 |
@@ -47,11 +60,45 @@
 
 ---
 
-## 配套交互式高管实战 HTML PPT（浏览器直接打开）
+## 配套交互式高管实战 HTML PPT（共 21 份，浏览器直接打开）
 
-- [`decks/2026-11-20_AI谄媚与德鲁克决策_高管实战PPT.html`](./decks/2026-11-20_AI谄媚与德鲁克决策_高管实战PPT.html) — 《为什么 AI 越顺从你，决策越危险？HBR × 德鲁克反面意见实战演示》
-- [`decks/2026-11-20_空心金字塔危机_高管实战PPT.html`](./decks/2026-11-20_空心金字塔危机_高管实战PPT.html) — 《AI 降本背后的“空心金字塔”危机与反向学徒制》
+- [`2026-11-27_高绩效刺头治理与边界立规_咨询实战PPT`](./decks/2026-11-27_%E9%AB%98%E7%BB%A9%E6%95%88%E5%88%BA%E5%A4%B4%E6%B2%BB%E7%90%86%E4%B8%8E%E8%BE%B9%E7%95%8C%E7%AB%8B%E8%A7%84_%E5%92%A8%E8%AF%A2%E5%AE%9E%E6%88%98PPT.html)
+- [`2026-11-27_能力惩罚与公平派工机制_咨询实战PPT`](./decks/2026-11-27_%E8%83%BD%E5%8A%9B%E6%83%A9%E7%BD%9A%E4%B8%8E%E5%85%AC%E5%B9%B3%E6%B4%BE%E5%B7%A5%E6%9C%BA%E5%88%B6_%E5%92%A8%E8%AF%A2%E5%AE%9E%E6%88%98PPT.html)
+- [`2026-11-27_破除团队伪和谐与假共识_咨询实战PPT`](./decks/2026-11-27_%E7%A0%B4%E9%99%A4%E5%9B%A2%E9%98%9F%E4%BC%AA%E5%92%8C%E8%B0%90%E4%B8%8E%E5%81%87%E5%85%B1%E8%AF%86_%E5%92%A8%E8%AF%A2%E5%AE%9E%E6%88%98PPT.html)
+- [`2026-11-27_无指责复盘与公正文化_咨询实战PPT`](./decks/2026-11-27_%E6%97%A0%E6%8C%87%E8%B4%A3%E5%A4%8D%E7%9B%98%E4%B8%8E%E5%85%AC%E6%AD%A3%E6%96%87%E5%8C%96_%E5%92%A8%E8%AF%A2%E5%AE%9E%E6%88%98PPT.html)
+- [`2026-11-26_项目延期与坏消息向上汇报_咨询实战PPT`](./decks/2026-11-26_%E9%A1%B9%E7%9B%AE%E5%BB%B6%E6%9C%9F%E4%B8%8E%E5%9D%8F%E6%B6%88%E6%81%AF%E5%90%91%E4%B8%8A%E6%B1%87%E6%8A%A5_%E5%92%A8%E8%AF%A2%E5%AE%9E%E6%88%98PPT.html)
+- [`2026-11-26_薪酬倒挂与激励相容机制_咨询实战PPT`](./decks/2026-11-26_%E8%96%AA%E9%85%AC%E5%80%92%E6%8C%82%E4%B8%8E%E6%BF%80%E5%8A%B1%E7%9B%B8%E5%AE%B9%E6%9C%BA%E5%88%B6_%E5%92%A8%E8%AF%A2%E5%AE%9E%E6%88%98PPT.html)
+- [`2026-11-25_核心骨干留才与离职预警_咨询实战PPT`](./decks/2026-11-25_%E6%A0%B8%E5%BF%83%E9%AA%A8%E5%B9%B2%E7%95%99%E6%89%8D%E4%B8%8E%E7%A6%BB%E8%81%8C%E9%A2%84%E8%AD%A6_%E5%92%A8%E8%AF%A2%E5%AE%9E%E6%88%98PPT.html)
+- [`2026-11-25_招聘识人与防面霸X光追问_咨询实战PPT`](./decks/2026-11-25_%E6%8B%9B%E8%81%98%E8%AF%86%E4%BA%BA%E4%B8%8E%E9%98%B2%E9%9D%A2%E9%9C%B8X%E5%85%89%E8%BF%BD%E9%97%AE_%E5%92%A8%E8%AF%A2%E5%AE%9E%E6%88%98PPT.html)
+- [`2026-11-24_空降主管前90天着陆_咨询实战PPT`](./decks/2026-11-24_%E7%A9%BA%E9%99%8D%E4%B8%BB%E7%AE%A1%E5%89%8D90%E5%A4%A9%E7%9D%80%E9%99%86_%E5%92%A8%E8%AF%A2%E5%AE%9E%E6%88%98PPT.html)
+- [`2026-11-24_向上说不与优先级置换_咨询实战PPT`](./decks/2026-11-24_%E5%90%91%E4%B8%8A%E8%AF%B4%E4%B8%8D%E4%B8%8E%E4%BC%98%E5%85%88%E7%BA%A7%E7%BD%AE%E6%8D%A2_%E5%92%A8%E8%AF%A2%E5%AE%9E%E6%88%98PPT.html)
+- [`2026-11-24_30分钟高效周会改造_咨询实战PPT`](./decks/2026-11-24_30%E5%88%86%E9%92%9F%E9%AB%98%E6%95%88%E5%91%A8%E4%BC%9A%E6%94%B9%E9%80%A0_%E5%92%A8%E8%AF%A2%E5%AE%9E%E6%88%98PPT.html)
+- [`2026-11-23_跨部门破墙与非职权影响力_咨询实战PPT`](./decks/2026-11-23_%E8%B7%A8%E9%83%A8%E9%97%A8%E7%A0%B4%E5%A2%99%E4%B8%8E%E9%9D%9E%E8%81%8C%E6%9D%83%E5%BD%B1%E5%93%8D%E5%8A%9B_%E5%92%A8%E8%AF%A2%E5%AE%9E%E6%88%98PPT.html)
+- [`2026-11-23_年底绩效面谈与彻底坦诚_咨询实战PPT`](./decks/2026-11-23_%E5%B9%B4%E5%BA%95%E7%BB%A9%E6%95%88%E9%9D%A2%E8%B0%88%E4%B8%8E%E5%BD%BB%E5%BA%95%E5%9D%A6%E8%AF%9A_%E5%92%A8%E8%AF%A2%E5%AE%9E%E6%88%98PPT.html)
+- [`2026-11-23_从骨干到管理者_FromDoerToLeader_咨询实战PPT`](./decks/2026-11-23_%E4%BB%8E%E9%AA%A8%E5%B9%B2%E5%88%B0%E7%AE%A1%E7%90%86%E8%80%85_FromDoerToLeader_%E5%92%A8%E8%AF%A2%E5%AE%9E%E6%88%98PPT.html)
+- [`2026-11-22_AgentAutoloop与授权边界_高管实战PPT`](./decks/2026-11-22_AgentAutoloop%E4%B8%8E%E6%8E%88%E6%9D%83%E8%BE%B9%E7%95%8C_%E9%AB%98%E7%AE%A1%E5%AE%9E%E6%88%98PPT.html)
+- [`2026-11-21_精致工作废品与职场垃圾税_高管实战PPT`](./decks/2026-11-21_%E7%B2%BE%E8%87%B4%E5%B7%A5%E4%BD%9C%E5%BA%9F%E5%93%81%E4%B8%8E%E8%81%8C%E5%9C%BA%E5%9E%83%E5%9C%BE%E7%A8%8E_%E9%AB%98%E7%AE%A1%E5%AE%9E%E6%88%98PPT.html)
+- [`2026-11-21_破除好学生陷阱与财富阶层跃迁_高管实战PPT`](./decks/2026-11-21_%E7%A0%B4%E9%99%A4%E5%A5%BD%E5%AD%A6%E7%94%9F%E9%99%B7%E9%98%B1%E4%B8%8E%E8%B4%A2%E5%AF%8C%E9%98%B6%E5%B1%82%E8%B7%83%E8%BF%81_%E9%AB%98%E7%AE%A1%E5%AE%9E%E6%88%98PPT.html)
+- [`2026-11-21_员工用外挂被开除判赔与团队红绿灯宪章_高管实战PPT`](./decks/2026-11-21_%E5%91%98%E5%B7%A5%E7%94%A8%E5%A4%96%E6%8C%82%E8%A2%AB%E5%BC%80%E9%99%A4%E5%88%A4%E8%B5%94%E4%B8%8E%E5%9B%A2%E9%98%9F%E7%BA%A2%E7%BB%BF%E7%81%AF%E5%AE%AA%E7%AB%A0_%E9%AB%98%E7%AE%A1%E5%AE%9E%E6%88%98PPT.html)
+- [`2026-11-21_代理式安全感与NLP高情商沟通_高管实战PPT`](./decks/2026-11-21_%E4%BB%A3%E7%90%86%E5%BC%8F%E5%AE%89%E5%85%A8%E6%84%9F%E4%B8%8ENLP%E9%AB%98%E6%83%85%E5%95%86%E6%B2%9F%E9%80%9A_%E9%AB%98%E7%AE%A1%E5%AE%9E%E6%88%98PPT.html)
+- [`2026-11-20_空心金字塔危机_高管实战PPT`](./decks/2026-11-20_%E7%A9%BA%E5%BF%83%E9%87%91%E5%AD%97%E5%A1%94%E5%8D%B1%E6%9C%BA_%E9%AB%98%E7%AE%A1%E5%AE%9E%E6%88%98PPT.html)
+- [`2026-11-20_AI谄媚与德鲁克决策_高管实战PPT`](./decks/2026-11-20_AI%E8%B0%84%E5%AA%9A%E4%B8%8E%E5%BE%B7%E9%B2%81%E5%85%8B%E5%86%B3%E7%AD%96_%E9%AB%98%E7%AE%A1%E5%AE%9E%E6%88%98PPT.html)
 
+---
+
+## 2× Retina 咨询级管理逻辑图谱（`visuals/`）
+
+### `anti-penalty-scorecard`
+- [01_出错归因思维导图](./visuals/anti-penalty-scorecard/01_%E5%87%BA%E9%94%99%E5%BD%92%E5%9B%A0%E6%80%9D%E7%BB%B4%E5%AF%BC%E5%9B%BE.png)
+- [02_罚款死循环vs积分正循环逻辑图](./visuals/anti-penalty-scorecard/02_%E7%BD%9A%E6%AC%BE%E6%AD%BB%E5%BE%AA%E7%8E%AFvs%E7%A7%AF%E5%88%86%E6%AD%A3%E5%BE%AA%E7%8E%AF%E9%80%BB%E8%BE%91%E5%9B%BE.png)
+- [03_员工出错10秒决策流程图](./visuals/anti-penalty-scorecard/03_%E5%91%98%E5%B7%A5%E5%87%BA%E9%94%9910%E7%A7%92%E5%86%B3%E7%AD%96%E6%B5%81%E7%A8%8B%E5%9B%BE.png)
+- [04_AI安准卡教练实测演示](./visuals/anti-penalty-scorecard/04_AI%E5%AE%89%E5%87%86%E5%8D%A1%E6%95%99%E7%BB%83%E5%AE%9E%E6%B5%8B%E6%BC%94%E7%A4%BA.png)
+
+### `team-backbone-shield`
+- [01_下属挨骂3种主管结局思维导图](./visuals/team-backbone-shield/01_%E4%B8%8B%E5%B1%9E%E6%8C%A8%E9%AA%823%E7%A7%8D%E4%B8%BB%E7%AE%A1%E7%BB%93%E5%B1%80%E6%80%9D%E7%BB%B4%E5%AF%BC%E5%9B%BE.png)
+- [02_讨好塌方vs安全圈铁军飞轮逻辑图](./visuals/team-backbone-shield/02_%E8%AE%A8%E5%A5%BD%E5%A1%8C%E6%96%B9vs%E5%AE%89%E5%85%A8%E5%9C%88%E9%93%81%E5%86%9B%E9%A3%9E%E8%BD%AE%E9%80%BB%E8%BE%91%E5%9B%BE.png)
+- [03_下属被骂10秒护短决策流程图](./visuals/team-backbone-shield/03_%E4%B8%8B%E5%B1%9E%E8%A2%AB%E9%AA%8210%E7%A7%92%E6%8A%A4%E7%9F%AD%E5%86%B3%E7%AD%96%E6%B5%81%E7%A8%8B%E5%9B%BE.png)
+- [04_AI硬气挡刀实测演示](./visuals/team-backbone-shield/04_AI%E7%A1%AC%E6%B0%94%E6%8C%A1%E5%88%80%E5%AE%9E%E6%B5%8B%E6%BC%94%E7%A4%BA.png)
 ---
 
 ## 快速使用方式
@@ -65,5 +112,5 @@
 ---
 
 ## 关注作者
-微信公众号：**LeanEdge**（每周拆解 AI 时代的组织治理、管理学实战与开源领导力技能）
-欢迎提交 Issue 或 PR，一起共建面向 AI 时代的开源管理学兵器库！
+微信公众号：**LeanEdge**（简单、有趣、有价值 —— 创造价值、享受价值、传播分享价值；物质低配，认知高配）  
+后台回复 **【资料】** 即可获取全套飞书管理资料总库与无水印超清图包。欢迎 Star、提交 Issue 或 PR，一起共建面向 AI 时代的开源管理学兵器库！
