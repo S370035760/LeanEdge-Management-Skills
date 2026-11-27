@@ -58,6 +58,7 @@ LeanEdge-Management-Skills/
 | [`toxic-star-boundary-coach`](./skills/toxic-star-boundary-coach/) | 哈佛“毒性员工”隐性成本账 + 《关键对话》破除傻瓜选择 + 双轨契约 | **治理业绩第一却破坏规则的“刺头”**：算清团队隐性流失账、模拟刺头拿离职要挟对练、生成《高绩效边界契约与单点备份清单》 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 | [`workload-fairness-coach`](./skills/workload-fairness-coach/) | 杜克“责任重负”研究 + 《给予与索取》慷慨耗竭边界 + Kerr 激励对齐 | **破解“能者多劳”能力惩罚与逆向淘汰**：审计计划外救火负荷、演练骨干沉默抗议止损对话、生成《公平派工与负荷止损单》 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 | [`strategic-subtraction-coach`](./skills/strategic-subtraction-coach/) | 山姆会员店 260 元门槛与 4000 窄 SKU 哲学 + 《选择的悖论》认知心理学 | **砍掉 80% 伪需求打造高信任爆品团队**：货架瘦身提炼 3 大单品与《不做清单》、演练“需求门票费”体面拦截杂活、生成进一必出一作战看板 | Agent Skill (`SKILL.md`) / 通用 Prompt |
+| [`metric-gaming-auditor`](./skills/metric-gaming-auditor/) | Meta“Claudeonomics”刷榜事件 + 古德哈特定律 + 《指标陷阱》 | **终结“把油耗当里程”的刷分式假考核**：AI 扮演老油条模拟钻空子刷分路径，剔除过程伪指标，重构“产出÷成本+质量否决锁”双约束考核卡 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 
 ---
 
@@ -105,6 +106,12 @@ LeanEdge-Management-Skills/
 - [02_大杂烩过载vs窄SKU爆品逻辑图](./visuals/strategic-subtraction-coach/02_%E5%A4%A7%E6%9D%82%E7%83%A9%E8%BF%87%E8%BD%BDvs%E7%AA%84SKU%E7%88%86%E5%93%81%E9%80%BB%E8%BE%91%E5%9B%BE.png)
 - [03_新需求10秒山姆门槛决策流程图](./visuals/strategic-subtraction-coach/03_%E6%96%B0%E9%9C%80%E6%B1%8210%E7%A7%92%E5%B1%B1%E5%A7%86%E9%97%A8%E6%A7%9B%E5%86%B3%E7%AD%96%E6%B5%81%E7%A8%8B%E5%9B%BE.png)
 - [04_AI战略减法教练实测演示](./visuals/strategic-subtraction-coach/04_AI%E6%88%98%E7%95%A5%E5%87%8F%E6%B3%95%E6%95%99%E7%BB%83%E5%AE%9E%E6%B5%8B%E6%BC%94%E7%A4%BA.png)
+
+### `metric-gaming-auditor`
+- [01_指标异化三大陷阱思维导图](./visuals/metric-gaming-auditor/01_%E6%8C%87%E6%A0%87%E5%BC%82%E5%8C%96%E4%B8%89%E5%A4%A7%E9%99%B7%E9%98%B1%E6%80%9D%E7%BB%B4%E5%AF%BC%E5%9B%BE.png)
+- [02_过程刷榜死循环vs价值锚定飞轮逻辑图](./visuals/metric-gaming-auditor/02_%E8%BF%87%E7%A8%8B%E5%88%B7%E6%A6%9C%E6%AD%BB%E5%BE%AA%E7%8E%AFvs%E4%BB%B7%E5%80%BC%E9%94%9A%E5%AE%9A%E9%A3%9E%E8%BD%AE%E9%80%BB%E8%BE%91%E5%9B%BE.png)
+- [03_考核指标10秒防刷分决策流程图](./visuals/metric-gaming-auditor/03_%E8%80%83%E6%A0%B8%E6%8C%87%E6%A0%8710%E7%A7%92%E9%98%B2%E5%88%B7%E5%88%86%E5%86%B3%E7%AD%96%E6%B5%81%E7%A8%8B%E5%9B%BE.png)
+- [04_AI指标排雷教练实测演示](./visuals/metric-gaming-auditor/04_AI%E6%8C%87%E6%A0%87%E6%8E%92%E9%9B%B7%E6%95%99%E7%BB%83%E5%AE%9E%E6%B5%8B%E6%BC%94%E7%A4%BA.png)
 
 ---
 
