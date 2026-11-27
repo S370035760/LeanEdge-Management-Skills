@@ -57,6 +57,7 @@ LeanEdge-Management-Skills/
 | [`productive-conflict-coach`](./skills/productive-conflict-coach/) | 《团队协作的五大障碍》建设性冲突 + 群体思维反制 + “不同意但承诺” | **破除“一团和气、会后敷衍”的伪和谐**：会议开场词排雷、礼貌敷衍骨干对练、10秒真假共识分流，生成《真共识承诺与异议记录卡》 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 | [`toxic-star-boundary-coach`](./skills/toxic-star-boundary-coach/) | 哈佛“毒性员工”隐性成本账 + 《关键对话》破除傻瓜选择 + 双轨契约 | **治理业绩第一却破坏规则的“刺头”**：算清团队隐性流失账、模拟刺头拿离职要挟对练、生成《高绩效边界契约与单点备份清单》 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 | [`workload-fairness-coach`](./skills/workload-fairness-coach/) | 杜克“责任重负”研究 + 《给予与索取》慷慨耗竭边界 + Kerr 激励对齐 | **破解“能者多劳”能力惩罚与逆向淘汰**：审计计划外救火负荷、演练骨干沉默抗议止损对话、生成《公平派工与负荷止损单》 | Agent Skill (`SKILL.md`) / 通用 Prompt |
+| [`strategic-subtraction-coach`](./skills/strategic-subtraction-coach/) | 山姆会员店 260 元门槛与 4000 窄 SKU 哲学 + 《选择的悖论》认知心理学 | **砍掉 80% 伪需求打造高信任爆品团队**：货架瘦身提炼 3 大单品与《不做清单》、演练“需求门票费”体面拦截杂活、生成进一必出一作战看板 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 
 ---
 
@@ -99,6 +100,12 @@ LeanEdge-Management-Skills/
 - [02_讨好塌方vs安全圈铁军飞轮逻辑图](./visuals/team-backbone-shield/02_%E8%AE%A8%E5%A5%BD%E5%A1%8C%E6%96%B9vs%E5%AE%89%E5%85%A8%E5%9C%88%E9%93%81%E5%86%9B%E9%A3%9E%E8%BD%AE%E9%80%BB%E8%BE%91%E5%9B%BE.png)
 - [03_下属被骂10秒护短决策流程图](./visuals/team-backbone-shield/03_%E4%B8%8B%E5%B1%9E%E8%A2%AB%E9%AA%8210%E7%A7%92%E6%8A%A4%E7%9F%AD%E5%86%B3%E7%AD%96%E6%B5%81%E7%A8%8B%E5%9B%BE.png)
 - [04_AI硬气挡刀实测演示](./visuals/team-backbone-shield/04_AI%E7%A1%AC%E6%B0%94%E6%8C%A1%E5%88%80%E5%AE%9E%E6%B5%8B%E6%BC%94%E7%A4%BA.png)
+### `strategic-subtraction-coach`
+- [01_大卖场式团队死穴思维导图](./visuals/strategic-subtraction-coach/01_%E5%A4%A7%E5%8D%96%E5%9C%BA%E5%BC%8F%E5%9B%A2%E9%98%9F%E6%AD%BB%E7%A9%B4%E6%80%9D%E7%BB%B4%E5%AF%BC%E5%9B%BE.png)
+- [02_大杂烩过载vs窄SKU爆品逻辑图](./visuals/strategic-subtraction-coach/02_%E5%A4%A7%E6%9D%82%E7%83%A9%E8%BF%87%E8%BD%BDvs%E7%AA%84SKU%E7%88%86%E5%93%81%E9%80%BB%E8%BE%91%E5%9B%BE.png)
+- [03_新需求10秒山姆门槛决策流程图](./visuals/strategic-subtraction-coach/03_%E6%96%B0%E9%9C%80%E6%B1%8210%E7%A7%92%E5%B1%B1%E5%A7%86%E9%97%A8%E6%A7%9B%E5%86%B3%E7%AD%96%E6%B5%81%E7%A8%8B%E5%9B%BE.png)
+- [04_AI战略减法教练实测演示](./visuals/strategic-subtraction-coach/04_AI%E6%88%98%E7%95%A5%E5%87%8F%E6%B3%95%E6%95%99%E7%BB%83%E5%AE%9E%E6%B5%8B%E6%BC%94%E7%A4%BA.png)
+
 ---
 
 ## 快速使用方式
