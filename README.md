@@ -40,6 +40,7 @@
 | [`bad-news-framing-coach`](./skills/bad-news-framing-coach/) | 危机公关心理学 + 归因理论 + 结构思考力金字塔原理 | **项目延期与坏消息向上汇报**：克服瞒报甩锅陷阱，高压老板拍桌模拟对练，生成带止损底线与A/B方案的《1页纸破局决策单》 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 | [`blameless-postmortem-coach`](./skills/blameless-postmortem-coach/) | 《黑匣子思维》开环纠偏 + 心理安全感 + 公正文化 (Just Culture) | **终结“复盘变批斗会”死循环**：开场词指责排雷、换人测试分流、防御甩锅对练，生成带硬核防呆动作的《一页纸无指责复盘纠偏单》 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 | [`productive-conflict-coach`](./skills/productive-conflict-coach/) | 《团队协作的五大障碍》建设性冲突 + 群体思维反制 + “不同意但承诺” | **破除“一团和气、会后敷衍”的伪和谐**：会议开场词排雷、礼貌敷衍骨干对练、10秒真假共识分流，生成《真共识承诺与异议记录卡》 | Agent Skill (`SKILL.md`) / 通用 Prompt |
+| [`toxic-star-boundary-coach`](./skills/toxic-star-boundary-coach/) | 哈佛“毒性员工”隐性成本账 + 《关键对话》破除傻瓜选择 + 双轨契约 | **治理业绩第一却破坏规则的“刺头”**：算清团队隐性流失账、模拟刺头拿离职要挟对练、生成《高绩效边界契约与单点备份清单》 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 
 ---
 
