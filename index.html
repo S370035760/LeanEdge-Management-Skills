@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LeanEdge · 管理课件总库 & 工业 AI 车间布局服务中心</title>
+  <style>
+    :root { --bg:#f8fafc; --navy:#13294b; --gold:#d4af37; --amber:#b45309; --red:#b83b2a; --card:#ffffff; --line:#e2e8f0; --muted:#475569; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:#1e293b; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif; line-height:1.65; }
+    .hero { background:linear-gradient(135deg,#0f172a 0%,#13294b 100%); color:#fff; padding:32px 18px 28px; }
+    .wrap { max-width:920px; margin:0 auto; padding:0 16px; }
+    .eyebrow { display:inline-block; background:rgba(212,175,55,0.18); border:1px solid rgba(212,175,55,0.5); color:#f5d061; font-size:12px; font-weight:700; padding:3px 10px; border-radius:99px; letter-spacing:1px; margin-bottom:10px; }
+    .hero h1 { margin:0 0 10px; font-size:24px; line-height:1.35; }
+    .hero p { margin:0; color:#cbd5e1; font-size:14px; max-width:720px; }
+    .section { margin:24px auto; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px; margin-bottom:16px; box-shadow:0 4px 16px rgba(15,23,42,0.04); }
+    .card.gold { border-top:4px solid var(--gold); background:linear-gradient(180deg,#fffdf7 0%,#ffffff 100%); }
+    .card.navy { border-top:4px solid var(--navy); }
+    h2 { margin:0 0 12px; font-size:18px; color:var(--navy); display:flex; align-items:center; gap:8px; }
+    .badge { font-size:11px; font-weight:800; padding:2px 8px; border-radius:4px; color:#fff; background:var(--amber); }
+    .badge.navy { background:var(--navy); color:#f5d061; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; }
+    .item { border:1px solid var(--line); border-radius:8px; padding:13px 14px; background:#fff; display:flex; flex-direction:column; justify-content:space-between; }
+    .item h3 { margin:0 0 6px; font-size:15px; color:var(--navy); }
+    .item p { margin:0 0 10px; font-size:13px; color:var(--muted); }
+    .btn { display:inline-block; text-align:center; background:var(--navy); color:#fff; text-decoration:none; font-size:13px; font-weight:700; padding:8px 12px; border-radius:6px; }
+    .btn.gold { background:var(--amber); }
+    .btn.outline { background:#f8fafc; color:var(--navy); border:1px solid #cbd5e1; }
+    .wx-box { margin-top:12px; padding:12px 14px; background:#fffbeb; border:1px solid #fcd34d; border-radius:8px; font-size:13.5px; color:#78350f; }
+    .wx-id { display:inline-block; background:#fff; border:1px solid #d97706; color:#b45309; font-weight:800; padding:2px 8px; border-radius:4px; font-family:Menlo,Consolas,monospace; cursor:pointer; }
+    .deck-list { display:grid; grid-template-columns:repeat(auto-fit,minmax(270px,1fr)); gap:8px; }
+    .deck-link { display:block; padding:9px 12px; background:#f8fafc; border:1px solid var(--line); border-radius:6px; color:var(--navy); text-decoration:none; font-size:13px; font-weight:600; }
+    .deck-link:hover { background:#eff6ff; border-color:#93c5fd; }
+    footer { text-align:center; padding:24px 16px 40px; font-size:12.5px; color:#64748b; }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <div class="wrap">
+      <span class="eyebrow">LEANEDGE × LEANSTART · 官方资源与方案中心</span>
+      <h1>简单、有趣、有价值 —— 让管理与工业 AI 真正落地</h1>
+      <p>主理人深耕供应链与生鲜物流运营 17 年，曾任全国 35 个配送中心运营经理（覆盖园区筹建、冷链仓储、鲜切加工及 ERP/WMS/MES 落地）。这里汇总全部免费交互课件、在线产能自测工具、已验证扣子技能与一对一车间布局服务。</p>
+    </div>
+  </div>
+
+  <div class="wrap section">
+    <!-- 1. 免费在线交互工具 -->
+    <div class="card navy">
+      <h2><span class="badge navy">FREE TOOL</span> 免安装在线交互自测 & 实测样图</h2>
+      <div class="grid">
+        <div class="item">
+          <div>
+            <h3>⚡ 单场地三工序产能瓶颈自测器</h3>
+            <p>多加一个工位，产线瓶颈会不会立刻转移到下一道？手机直接改数字，10 秒算出各工序日上限与缺口。</p>
+          </div>
+          <a class="btn" href="./tools/capacity-calculator.html">立即在线试算 →</a>
+        </div>
+        <div class="item">
+          <div>
+            <h3>📐 300㎡ 车间 2D/3D 实测样图与内测台</h3>
+            <p>查看无错字 2D 平面动线图与 3D 等轴测剖切汇报图对比，或直接提交场地尺寸体验 4K 概念生成。</p>
+          </div>
+          <a class="btn outline" href="https://www.angetlean.com/layout/" target="_blank" rel="noopener">打开官网案例与工作台 ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. 一对一高性价比交付服务 -->
+    <div class="card gold">
+      <h2><span class="badge">1-ON-1 SERVICE</span> 急着开会汇报 / 不想折腾软件？人工快交方案（¥199 起）</h2>
+      <div class="grid">
+        <div class="item">
+          <div>
+            <h3>方案 A｜¥199 / 次</h3>
+            <p><strong>单张平面草图转 3D 立体汇报图 + 动线批注</strong><br/>适合已有手绘草图/CAD截图，24h 内交付高清无错字 3D 鸟瞰图 + 最多 3 处人货交叉/折返避坑建议（含1次微调）。</p>
+          </div>
+        </div>
+        <div class="item">
+          <div>
+            <h3>方案 B｜¥499 / 次</h3>
+            <p><strong>新场地/车间「2D分区动线 + 3D效果图」双件套</strong><br/>适合新租厂房、冷链/生鲜果切/中央厨房/仓库（300~2000㎡），不会画 CAD 也能拿到正投影单向流线图 + 3D 汇报图。</p>
+          </div>
+        </div>
+        <div class="item">
+          <div>
+            <h3>方案 C｜¥999 ～ ¥1,999</h3>
+            <p><strong>整仓布局深度复核 + 峰值产能与定岗人数核算</strong><br/>回答老板最痛问题：旺季目标产量撑不撑得住？真瓶颈在哪道工序？交付 2D/3D 全图 + 产能平衡表 + 优先改善清单。</p>
+          </div>
+        </div>
+      </div>
+      <div class="wx-box">
+        📲 <strong>对接方式（明码标价 · 愿者上钩）：</strong>点击复制主理人微信
+        <span class="wx-id" onclick="navigator.clipboard.writeText('lifewithlove88');this.innerText='lifewithlove88 (已复制)'">lifewithlove88</span>
+        （添加请备注：<strong>布局诊断</strong>）。发「场地用途 + 长宽尺寸 + 现有草图」即可快速评估能否接单。<br/>
+        <span style="font-size:12px;color:#92400e;">注：定位前期概念规划与内部决策汇报方案，不替代设计院盖章施工蓝图及法定消防/环评审批。</span>
+      </div>
+    </div>
+
+    <!-- 3. 扣子官方已验证付费技能 -->
+    <div class="card navy">
+      <h2><span class="badge navy">COZE SKILLS</span> 扣子官方商店自助 AI 技能（即订即用）</h2>
+      <div class="grid">
+        <div class="item">
+          <div>
+            <h3>① 2D平面图转3D效果图专业版（¥28/月）</h3>
+            <p>销冠工具：上传平面图，严格锁定门窗与分区位置生成等轴测/鸟瞰立体图。</p>
+          </div>
+          <a class="btn gold" href="https://www.coze.cn/skills?skill_share_pid=7640904637083664434" target="_blank" rel="noopener">前往扣子订阅 ↗</a>
+        </div>
+        <div class="item">
+          <div>
+            <h3>② 工厂智能布局设计助手 v4.6（¥88/月）</h3>
+            <p>内置几何防穿机校验，一次直出「2D平面 + 3D彩色线稿 + 3D写实」汇报三件套。</p>
+          </div>
+          <a class="btn gold" href="https://www.coze.cn/skills?skill_share_pid=7597450318019903551" target="_blank" rel="noopener">前往扣子订阅 ↗</a>
+        </div>
+        <div class="item">
+          <div>
+            <h3>③ 工厂精益全能包 SMED·OEE（¥88/月）</h3>
+            <p>13大工业模块全走 Python 确定性算账：换模甘特图、OEE 敏感性临界点、产线平衡。</p>
+          </div>
+          <a class="btn gold" href="https://www.coze.cn/skills?skill_share_pid=7706985970083627034" target="_blank" rel="noopener">前往扣子订阅 ↗</a>
+        </div>
+        <div class="item">
+          <div>
+            <h3>④ 健身动作库专家（1324标准动作）</h3>
+            <p>按部位/器械定制增肌减脂塑形计划，附标准动作步骤与防伤要领。</p>
+          </div>
+          <a class="btn outline" href="https://www.coze.cn/skills?skill_share_pid=7659945957932564523" target="_blank" rel="noopener">前往扣子查看 ↗</a>
+        </div>
+        <div class="item">
+          <div>
+            <h3>⑤ LeanEdge 动漫动作生成器</h3>
+            <p>覆盖 7 大品类 100+ 标准动作、8 种画风提示词与人体结构要领。</p>
+          </div>
+          <a class="btn outline" href="https://www.coze.cn/skills?skill_share_pid=7659945890567782442" target="_blank" rel="noopener">前往扣子查看 ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4. 免费管理课件与开源技能库 -->
+    <div class="card">
+      <h2><span class="badge navy">OPEN SOURCE</span> 《LeanEdge》高管实战交互式课件 & 26+ 管理对练技能</h2>
+      <p style="margin:0 0 12px;font-size:13.5px;color:var(--muted);">点击下方任意课件即可在手机/电脑浏览器直接全屏滑动阅读；全部通用 Prompt 与 2× 超清逻辑导图详见 <a href="https://github.com/S370035760/LeanEdge-Management-Skills" target="_blank" rel="noopener">GitHub 开源总库 ↗</a>。</p>
+      <div class="deck-list">
+        <a class="deck-link" href="./decks/2026-11-27_高绩效刺头治理与边界立规_咨询实战PPT.html">📊 高绩效刺头治理与边界立规</a>
+        <a class="deck-link" href="./decks/2026-11-27_能力惩罚与公平派工机制_咨询实战PPT.html">📊 破解“能者多劳”能力惩罚与公平派工</a>
+        <a class="deck-link" href="./decks/2026-11-27_破除团队伪和谐与假共识_咨询实战PPT.html">📊 破除团队伪和谐与假共识</a>
+        <a class="deck-link" href="./decks/2026-11-27_无指责复盘与公正文化_咨询实战PPT.html">📊 终结批斗会：无指责复盘与公正文化</a>
+        <a class="deck-link" href="./decks/2026-11-26_项目延期与坏消息向上汇报_咨询实战PPT.html">📊 项目延期与坏消息向上汇报破局</a>
+        <a class="deck-link" href="./decks/2026-11-26_薪酬倒挂与激励相容机制_咨询实战PPT.html">📊 新老员工薪酬倒挂与激励相容</a>
+        <a class="deck-link" href="./decks/2026-11-25_核心骨干留才与离职预警_咨询实战PPT.html">📊 提前3个月守住骨干：离职预警雷达</a>
+        <a class="deck-link" href="./decks/2026-11-25_招聘识人与防面霸X光追问_咨询实战PPT.html">📊 招聘防“面霸”4层X光追问</a>
+        <a class="deck-link" href="./decks/2026-11-24_30分钟高效周会改造_咨询实战PPT.html">📊 两小时流水账周会砍到30分钟</a>
+        <a class="deck-link" href="./decks/2026-11-24_向上说不与优先级置换_咨询实战PPT.html">📊 中层体面向上说“不”与优先级置换</a>
+        <a class="deck-link" href="./decks/2026-11-23_跨部门破墙与非职权影响力_咨询实战PPT.html">📊 跨部门破墙与非职权影响力</a>
+        <a class="deck-link" href="./decks/2026-11-23_年底绩效面谈与彻底坦诚_咨询实战PPT.html">📊 年底低绩效面谈硬仗与彻底坦诚</a>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    微信公众号：<strong>LeanEdge</strong>（管理与领导力日更） ｜ <strong>leanstart</strong>（工业 AI 与精益实测）<br/>
+    物质低配 · 认知高配
+  </footer>
+</body>
+</html>

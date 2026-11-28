@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LeanEdge · 单场地三工序产能瓶颈自测器（免安装在线版）</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --ink: #13294b;
+      --muted: #475569;
+      --accent: #13294b;
+      --gold: #b45309;
+      --warn: #b83b2a;
+      --warn-bg: #fef2f2;
+      --line: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; line-height: 1.65; }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 20px 16px 52px; }
+    .banner { background: #13294b; color: #f8fafc; padding: 11px 16px; border-radius: 8px; font-size: 13px; margin-bottom: 18px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
+    .banner a { color: #f5d061; text-decoration: none; font-weight: 700; }
+    .notice { background: #fffdf5; border: 1px solid #fde68a; border-left: 4px solid #d97706; color: #78350f; padding: 12px 15px; border-radius: 8px; font-size: 13.5px; margin-bottom: 18px; }
+    h1 { font-size: 24px; line-height: 1.35; margin: 0 0 8px; color: #0f172a; }
+    h2 { font-size: 17.5px; margin: 0 0 12px; color: #13294b; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px; margin-bottom: 18px; box-shadow: 0 4px 14px rgba(19,41,75,0.04); }
+    .grid-top { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-bottom: 14px; }
+    label { display: block; font-size: 13px; color: var(--muted); margin-bottom: 4px; font-weight: 600; }
+    input, select { width: 100%; padding: 8px 10px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 14px; color: var(--ink); background: #fff; }
+    table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 14px; }
+    th, td { padding: 8px 6px; border-bottom: 1px solid var(--line); text-align: left; }
+    th { color: var(--muted); font-size: 12px; font-weight: 700; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+    button { border: 1px solid var(--accent); background: var(--accent); color: #fff; padding: 10px 16px; border-radius: 6px; font-size: 13.5px; font-weight: 700; cursor: pointer; }
+    button.alt { background: #fff; color: var(--ink); }
+    .verdict { padding: 14px 16px; border-radius: 8px; font-size: 14.5px; margin-bottom: 14px; border-left: 5px solid #0f766e; background: #f0fdfa; }
+    .verdict.bad { border-left-color: var(--warn); background: var(--warn-bg); }
+    .bar-row { margin-bottom: 12px; }
+    .bar-head { display: flex; justify-content: space-between; font-size: 13px; font-weight: 600; margin-bottom: 4px; flex-wrap: wrap; gap: 4px; }
+    .bar-track { background: #e2e8f0; height: 22px; border-radius: 5px; overflow: hidden; }
+    .bar-fill { height: 100%; transition: width .2s ease; }
+    .fill-ok { background: #13294b; }
+    .fill-over { background: #b83b2a; }
+    .muted { color: var(--muted); font-size: 13px; }
+    .cta-box { background: linear-gradient(180deg, #fffdf7 0%, #ffffff 100%); border: 1px solid #e5dec9; border-top: 4px solid #d4af37; padding: 18px; border-radius: 10px; }
+    .wx-badge { display: inline-block; background: #fffbeb; border: 1px solid #f59e0b; color: #b45309; font-weight: 800; padding: 2px 8px; border-radius: 4px; font-family: Menlo, Consolas, monospace; cursor: pointer; }
+    @media (max-width: 640px) {
+      table, thead, tbody, th, td, tr { display: block; }
+      thead { display: none; }
+      tr { border: 1px solid var(--line); border-radius: 8px; padding: 8px; margin-bottom: 10px; }
+      td { border: none; padding: 4px 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="banner">
+      <span>LEANEDGE × LEANSTART · 免安装产能与瓶颈转移自测器（数据 100% 留在本机浏览器）</span>
+      <a href="../index.html">← 返回工具与课件总门户</a>
+    </div>
+
+    <h1>多加一个工位，你的产线瓶颈会不会立刻转移？</h1>
+    <p class="muted">很多工厂花几万块给某道工序加人加机器，结果日产量一箱没涨——修改下方数字，10 秒测出你的真实卡点与下一道隐形瓶颈。</p>
+
+    <div class="notice">
+      <strong>演示与工程边界声明：</strong>默认示例为构造演示数据；计算公式为 <code>独立并行工位数 × 班次分钟 × 60 × 有效作业比例 ÷ 单件周期秒数</code>（两人站同一张台子合做一件货仍算 1 个独立工位）。静态测算不替代现场安全隔离、消防通道与工程验收。
+    </div>
+
+    <div class="card">
+      <h2>1. 设定班次、峰值目标与通道状态</h2>
+      <div class="grid-top">
+        <div>
+          <label for="peakDemand">峰值目标日需求（件/箱）</label>
+          <input id="peakDemand" type="number" min="1" step="1" value="300" />
+        </div>
+        <div>
+          <label for="shiftMinutes">每班计划分钟（分钟）</label>
+          <input id="shiftMinutes" type="number" min="1" step="1" value="480" />
+        </div>
+        <div>
+          <label for="uptimePct">有效作业时间比例（0–1）</label>
+          <input id="uptimePct" type="number" min="0.05" max="1" step="0.01" value="0.85" />
+        </div>
+        <div>
+          <label for="aisleConflict">物料是否横穿人行/叉车通道？</label>
+          <select id="aisleConflict">
+            <option value="yes" selected>是（交叉共享通道，存在拥堵隐患）</option>
+            <option value="no">否（已单向流物理隔离）</option>
+          </select>
+        </div>
+      </div>
+
+      <h2>2. 填入各工序节拍与独立并行工位数</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>工序名称</th>
+            <th>单件周期（秒/件）</th>
+            <th>独立并行工位数（须独立成件）</th>
+            <th>当前配置人数（参考）</th>
+          </tr>
+        </thead>
+        <tbody id="stationsBody">
+          <tr>
+            <td><input type="text" class="st-name" value="清洗/装配 (Step 1)" /></td>
+            <td><input type="number" class="st-cycle" min="1" step="1" value="70" /></td>
+            <td><input type="number" class="st-parallel" min="1" step="1" value="1" /></td>
+            <td><input type="number" class="st-ops" min="1" step="1" value="2" /></td>
+          </tr>
+          <tr>
+            <td><input type="text" class="st-name" value="鲜切/包装 (Step 2)" /></td>
+            <td><input type="number" class="st-cycle" min="1" step="1" value="120" /></td>
+            <td><input type="number" class="st-parallel" min="1" step="1" value="1" /></td>
+            <td><input type="number" class="st-ops" min="1" step="1" value="1" /></td>
+          </tr>
+          <tr>
+            <td><input type="text" class="st-name" value="贴标/装箱 (Step 3)" /></td>
+            <td><input type="number" class="st-cycle" min="1" step="1" value="90" /></td>
+            <td><input type="number" class="st-parallel" min="1" step="1" value="1" /></td>
+            <td><input type="number" class="st-ops" min="1" step="1" value="1" /></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="actions">
+        <button type="button" id="btnBaseline">还原初始瓶颈（Step 2 = 1 工位）</button>
+        <button type="button" id="btnAddPacking">模拟只给 Step 2 加 1 个工位（看瓶颈转移！）</button>
+        <button type="button" class="alt" id="btnAddRow">+ 新增一道工序</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>3. 实时瓶颈诊断结论</h2>
+      <div id="verdictBox" class="verdict"></div>
+      <div id="barsBox"></div>
+      <p id="riskBox" class="muted"></p>
+    </div>
+
+    <div class="cta-box">
+      <h2>🏭 需要把你的真实车间变成「2D动线图 + 3D立体汇报图 + 产能对账报告」？</h2>
+      <p style="margin:0 0 10px;font-size:14px;">
+        <strong>方式 A｜自助 AI 工具直达：</strong><br/>
+        • <a href="https://www.coze.cn/skills?skill_share_pid=7640904637083664434" target="_blank" rel="noopener">扣子《2D平面图转3D效果图专业版》（¥28/月）</a> ｜
+        <a href="https://www.coze.cn/skills?skill_share_pid=7597450318019903551" target="_blank" rel="noopener">《工厂智能布局设计助手 v4.6》（¥88/月）</a> ｜
+        <a href="https://www.coze.cn/skills?skill_share_pid=7706985970083627034" target="_blank" rel="noopener">《工厂精益全能包 SMED·OEE》（¥88/月）</a><br/>
+        • <a href="https://www.angetlean.com/layout/" target="_blank" rel="noopener">查看 300㎡ 鲜切车间 2D/3D 实测样图与官网内测入口 ↗</a>
+      </p>
+      <p style="margin:0;padding-top:10px;border-top:1px dashed #cbd5e1;font-size:14px;">
+        <strong>方式 B｜主理人一对一快交服务（17年供应链与全国35个配送中心运营实战）：</strong><br/>
+        • <strong>¥199</strong>：已有草图/CAD ➔ 24h 代出无错字 3D 鸟瞰汇报图 + 3 处动线避坑批注<br/>
+        • <strong>¥499</strong>：新场地/改造车间 ➔ 定制「2D 分区单向流线图 + 3D 效果图」双件套<br/>
+        • <strong>¥999 起</strong>：整仓/车间布局深度复核 + 全工序峰值产能与定岗人数核算<br/>
+        📲 点击复制微信号：<span class="wx-badge" onclick="navigator.clipboard.writeText('lifewithlove88');this.innerText='lifewithlove88 (已复制！)'">lifewithlove88</span>（添加请备注：<strong>布局诊断</strong>）
+      </p>
+    </div>
+  </div>
+
+  <script>
+    function runAudit() {
+      const peak = Math.max(1, Number(document.getElementById("peakDemand").value) || 300);
+      const shift = Math.max(1, Number(document.getElementById("shiftMinutes").value) || 480);
+      let uptime = Number(document.getElementById("uptimePct").value) || 0.85;
+      if (uptime > 1) uptime = 1;
+      if (uptime <= 0) uptime = 0.05;
+      const conflict = document.getElementById("aisleConflict").value;
+
+      const rows = Array.from(document.querySelectorAll("#stationsBody tr"));
+      const items = rows.map(tr => {
+        const name = tr.querySelector(".st-name").value.trim() || "未命名工序";
+        const cycle = Math.max(1, Number(tr.querySelector(".st-cycle").value) || 60);
+        const parallel = Math.max(1, Math.floor(Number(tr.querySelector(".st-parallel").value) || 1));
+        const perParallel = (shift * 60 * uptime) / cycle;
+        const cap = parallel * perParallel;
+        const util = peak / cap;
+        const gap = cap - peak;
+        const needed = Math.ceil(peak / perParallel);
+        return { name, cycle, parallel, cap, util, gap, needed };
+      });
+
+      items.sort((a, b) => b.util - a.util);
+      const top = items[0];
+      const verdictText = top.util > 1 ? "⚠️ 峰值产能不足（存在硬瓶颈）" : (top.util > 0.85 ? "⚡ 高负荷紧绷预警（利用率 >85%）" : "✅ 理论产能满足目标峰值");
+      const vBox = document.getElementById("verdictBox");
+      vBox.className = "verdict" + (top.util > 1 ? " bad" : "");
+      vBox.innerHTML =
+        "<strong>诊断判定：" + verdictText + "</strong><br>" +
+        "当前第一瓶颈工序为 <strong>" + top.name + "</strong>，理论上限仅 <strong>" + top.cap.toFixed(0) + " 件/班</strong>（整线实际产出被它锁死在 " + top.cap.toFixed(0) + " 件！），" +
+        "相对目标 " + peak + " 件负荷率为 <strong>" + (top.util * 100).toFixed(1) + "%</strong>（缺口/余量：" +
+        (top.gap >= 0 ? "+" : "") + top.gap.toFixed(0) + " 件；至少需独立工位数：" + top.needed + " 个，当前 " + top.parallel + " 个）。";
+
+      const maxCap = Math.max(peak, ...items.map(i => i.cap));
+      document.getElementById("barsBox").innerHTML = items.map(i => {
+        const width = Math.min(100, (i.cap / maxCap) * 100).toFixed(1);
+        const over = i.util > 1;
+        return (
+          '<div class="bar-row">' +
+            '<div class="bar-head">' +
+              '<span>' + i.name + '（' + i.cycle + '秒/件 × ' + i.parallel + ' 工位）</span>' +
+              '<span>上限 ' + i.cap.toFixed(0) + ' 件 ｜ 负荷率 ' + (i.util * 100).toFixed(1) + '% ｜ ' + (i.gap >= 0 ? "余量 +" : "缺口 ") + i.gap.toFixed(0) + '</span>' +
+            '</div>' +
+            '<div class="bar-track"><div class="bar-fill ' + (over ? "fill-over" : "fill-ok") + '" style="width:' + width + '%"></div></div>' +
+          '</div>'
+        );
+      }).join("");
+
+      document.getElementById("riskBox").innerHTML =
+        conflict === "yes"
+          ? "<strong>🚨 空间动线风险：高</strong> —— 物料流横穿人行/叉车共享通道！单纯加人会加剧通道拥堵与安全风险，建议先做单向流布局隔离。"
+          : "<strong>✅ 空间动线状态：</strong> 已选物理隔离通道（落地前仍需按实际柱距与安全净空复核）。";
+    }
+
+    function setPackingParallel(n) {
+      document.getElementById("peakDemand").value = 300;
+      document.getElementById("shiftMinutes").value = 480;
+      document.getElementById("uptimePct").value = 0.85;
+      document.getElementById("aisleConflict").value = "yes";
+      const rows = document.querySelectorAll("#stationsBody tr");
+      rows[0].querySelector(".st-cycle").value = 70; rows[0].querySelector(".st-parallel").value = 1;
+      rows[1].querySelector(".st-cycle").value = 120; rows[1].querySelector(".st-parallel").value = n; rows[1].querySelector(".st-ops").value = n;
+      rows[2].querySelector(".st-cycle").value = 90; rows[2].querySelector(".st-parallel").value = 1;
+      runAudit();
+    }
+
+    document.getElementById("btnBaseline").onclick = () => setPackingParallel(1);
+    document.getElementById("btnAddPacking").onclick = () => setPackingParallel(2);
+    document.getElementById("btnAddRow").onclick = () => {
+      const tr = document.createElement("tr");
+      tr.innerHTML = '<td><input type="text" class="st-name" value="新工序" /></td><td><input type="number" class="st-cycle" min="1" step="1" value="80" /></td><td><input type="number" class="st-parallel" min="1" step="1" value="1" /></td><td><input type="number" class="st-ops" min="1" step="1" value="1" /></td>';
+      document.getElementById("stationsBody").appendChild(tr);
+      Array.from(tr.querySelectorAll("input")).forEach(el => el.addEventListener("input", runAudit));
+      runAudit();
+    };
+    Array.from(document.querySelectorAll("input, select")).forEach(el => el.addEventListener("input", runAudit));
+    runAudit();
+  </script>
+</body>
+</html>
