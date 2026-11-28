@@ -78,6 +78,7 @@ LeanEdge-Management-Skills/
 | [`strategic-subtraction-coach`](./skills/strategic-subtraction-coach/) | 山姆会员店 260 元门槛与 4000 窄 SKU 哲学 + 《选择的悖论》认知心理学 | **砍掉 80% 伪需求打造高信任爆品团队**：货架瘦身提炼 3 大单品与《不做清单》、演练“需求门票费”体面拦截杂活、生成进一必出一作战看板 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 | [`metric-gaming-auditor`](./skills/metric-gaming-auditor/) | Meta“Claudeonomics”刷榜事件 + 古德哈特定律 + 《指标陷阱》 | **终结“把油耗当里程”的刷分式假考核**：AI 扮演老油条模拟钻空子刷分路径，剔除过程伪指标，重构“产出÷成本+质量否决锁”双约束考核卡 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 | [`change-alignment-translator`](./skills/change-alignment-translator/) | 腾讯“一半陆军变海军”传成裁员50%乌龙 + 组织传话畸变 + 《瞬变》 | **防住战略动员传成裁员恐慌**：AI 化身最焦虑一线员工排雷模糊比喻，补齐“三张兜底船票”与防走样 FAQ 声明 | Agent Skill (`SKILL.md`) / 通用 Prompt |
+| [`sop-theater-detox`](./skills/sop-theater-detox/) | 茶颜悦色“空店口播+监控扣分”热议 + 表演式合规陷阱 + 《清单革命》 | **砍掉演给领导和监控看的“表演税”**：测出 SOP 表演含税率，把 20 条死板木偶剧本砍成 3 条真价值交付清单 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 
 ---
 
@@ -137,6 +138,12 @@ LeanEdge-Management-Skills/
 - [02_恐慌口号死循环vs船票换道飞轮逻辑图](./visuals/change-alignment-translator/02_%E6%81%90%E6%85%8C%E5%8F%A3%E5%8F%B7%E6%AD%BB%E5%BE%AA%E7%8E%AFvs%E8%88%B9%E7%A5%A8%E6%8D%A2%E9%81%93%E9%A3%9E%E8%BD%AE%E9%80%BB%E8%BE%91%E5%9B%BE.png)
 - [03_战略讲话10秒防走样决策流程图](./visuals/change-alignment-translator/03_%E6%88%98%E7%95%A5%E8%AE%B2%E8%AF%9D10%E7%A7%92%E9%98%B2%E8%B5%B0%E6%A0%B7%E5%86%B3%E7%AD%96%E6%B5%81%E7%A8%8B%E5%9B%BE.png)
 - [04_AI战略译码教练实测演示](./visuals/change-alignment-translator/04_AI%E6%88%98%E7%95%A5%E8%AF%91%E7%A0%81%E6%95%99%E7%BB%83%E5%AE%9E%E6%B5%8B%E6%BC%94%E7%A4%BA.png)
+
+### `sop-theater-detox`
+- [01_门店车间表演式合规思维导图](./visuals/sop-theater-detox/01_%E9%97%A8%E5%BA%97%E8%BD%A6%E9%97%B4%E8%A1%A8%E6%BC%94%E5%BC%8F%E5%90%88%E8%A7%84%E6%80%9D%E7%BB%B4%E5%AF%BC%E5%9B%BE.png)
+- [02_监控扣分演戏死循环vs价值交付飞轮](./visuals/sop-theater-detox/02_%E7%9B%91%E6%8E%A7%E6%89%A3%E5%88%86%E6%BC%94%E6%88%8F%E6%AD%BB%E5%BE%AA%E7%8E%AFvs%E4%BB%B7%E5%80%BC%E4%BA%A4%E4%BB%98%E9%A3%9E%E8%BD%AE.png)
+- [03_SOP巡检防表演10秒决策流程图](./visuals/sop-theater-detox/03_SOP%E5%B7%A1%E6%A3%80%E9%98%B2%E8%A1%A8%E6%BC%9410%E7%A7%92%E5%86%B3%E7%AD%96%E6%B5%81%E7%A8%8B%E5%9B%BE.png)
+- [04_AI一线SOP排毒教练实测演示](./visuals/sop-theater-detox/04_AI%E4%B8%80%E7%BA%BFSOP%E6%8E%92%E6%AF%92%E6%95%99%E7%BB%83%E5%AE%9E%E6%B5%8B%E6%BC%94%E7%A4%BA.png)
 
 ---
 
