@@ -83,6 +83,7 @@ LeanEdge-Management-Skills/
 | [`sop-theater-detox`](./skills/sop-theater-detox/) | 茶颜悦色“空店口播+监控扣分”热议 + 表演式合规陷阱 + 《清单革命》 | **砍掉演给领导和监控看的“表演税”**：测出 SOP 表演含税率，把 20 条死板木偶剧本砍成 3 条真价值交付清单 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 | [`system-over-hero-builder`](./skills/system-over-hero-builder/) | 瑞幸 3.89 万店 ONE SYSTEM 系统底座 + 《系统之美》+ 防呆清单 | **戒掉“超级骨干硬撑”的人治脆弱**：演练破解老兵“怕教会徒弟饿死师傅”防备，把隐性手感萃取为 1 页防呆检查表 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 | [`zombie-process-slayer`](./skills/zombie-process-slayer/) | 马斯克五步工作法（实名要求+10%错删线+最后自动化）+ 《埃隆·马斯克传》 | **清理无主“僵尸流程”与伪自动化**：实名溯源专杀部门名义下的废表废审批，演练接住“出事你负责”阻力并启动两周灰度断奶 | Agent Skill (`SKILL.md`) / 通用 Prompt |
+| [`gemba-truth-walk`](./skills/gemba-truth-walk/) | 格力直播“提前备好咖啡”热议 + 《丰田生产方式》现地现物（Gemba Walk） | **拆掉“样板间迎检”与防翻车假样本**：扫描零容错造假风险、演练拆穿下属“提前垫底”、生成《真现场免责巡检三步单》 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 
 ---
 
@@ -172,6 +173,12 @@ LeanEdge-Management-Skills/
 - [02_叠床架屋死循环vs先删后优飞轮逻辑图](./visuals/zombie-process-slayer/02_%E5%8F%A0%E5%BA%8A%E6%9E%B6%E5%B1%8B%E6%AD%BB%E5%BE%AA%E7%8E%AFvs%E5%85%88%E5%88%A0%E5%90%8E%E4%BC%98%E9%A3%9E%E8%BD%AE%E9%80%BB%E8%BE%91%E5%9B%BE.png)
 - [03_旧规矩实名剪枝10秒决策流程图](./visuals/zombie-process-slayer/03_%E6%97%A7%E8%A7%84%E7%9F%A9%E5%AE%9E%E5%90%8D%E5%89%AA%E6%9E%9D10%E7%A7%92%E5%86%B3%E7%AD%96%E6%B5%81%E7%A8%8B%E5%9B%BE.png)
 - [04_AI僵尸流程清理教练实测演示](./visuals/zombie-process-slayer/04_AI%E5%83%B5%E5%B0%B8%E6%B5%81%E7%A8%8B%E6%B8%85%E7%90%86%E6%95%99%E7%BB%83%E5%AE%9E%E6%B5%8B%E6%BC%94%E7%A4%BA.png)
+
+### `gemba-truth-walk`
+- [01_样板间迎检症思维导图](./visuals/gemba-truth-walk/01_%E6%A0%B7%E6%9D%BF%E9%97%B4%E8%BF%8E%E6%A3%80%E7%97%87%E6%80%9D%E7%BB%B4%E5%AF%BC%E5%9B%BE.png)
+- [02_零容错死循环vs真现场飞轮逻辑图](./visuals/gemba-truth-walk/02_%E9%9B%B6%E5%AE%B9%E9%94%99%E6%AD%BB%E5%BE%AA%E7%8E%AFvs%E7%9C%9F%E7%8E%B0%E5%9C%BA%E9%A3%9E%E8%BD%AE%E9%80%BB%E8%BE%91%E5%9B%BE.png)
+- [03_真现场巡检10秒决策流程图](./visuals/gemba-truth-walk/03_%E7%9C%9F%E7%8E%B0%E5%9C%BA%E5%B7%A1%E6%A3%8010%E7%A7%92%E5%86%B3%E7%AD%96%E6%B5%81%E7%A8%8B%E5%9B%BE.png)
+- [04_AI真现场巡检教练实测演示](./visuals/gemba-truth-walk/04_AI%E7%9C%9F%E7%8E%B0%E5%9C%BA%E5%B7%A1%E6%A3%80%E6%95%99%E7%BB%83%E5%AE%9E%E6%B5%8B%E6%BC%94%E7%A4%BA.png)
 
 ---
 
