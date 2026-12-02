@@ -85,6 +85,9 @@ LeanEdge-Management-Skills/
 | [`zombie-process-slayer`](./skills/zombie-process-slayer/) | 马斯克五步工作法（实名要求+10%错删线+最后自动化）+ 《埃隆·马斯克传》 | **清理无主“僵尸流程”与伪自动化**：实名溯源专杀部门名义下的废表废审批，演练接住“出事你负责”阻力并启动两周灰度断奶 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 | [`trust-ledger-architect`](./skills/trust-ledger-architect/) | Costco 1.5美元热狗40年不涨价 + 93%续卡率 + 《无限的游戏》 | **根治“防贼式抠小钱”流失内伤**：算清显性省钱与隐性寒心账，设计团队专属“热狗锚点”与200元免审抽检制 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 | [`zero-frills-efficiency`](./skills/zero-frills-efficiency/) | 奥乐齐 ALDI 带箱上架与精兵通岗制 + 《精益思想》 | **砍掉客户不买单的“拆纸箱式面子工程”**：剥离内部雕花PPT与折返浪费，落地1专多能通岗涨薪与单品打穿 | Agent Skill (`SKILL.md`) / 通用 Prompt |
+| [`workbuddy-agent-workflows`](./skills/workbuddy-agent-workflows/) | 腾讯 WorkBuddy 桌面智能体实测（Ask/Plan/Craft + @本地目录） | **批量洗 30 份烂表/扒百份合同与防幻觉验算**：沙盒文件夹安全准则 + 交叉求和校验锁 + 企微定时 Skill 模板 | Agent Skill (`SKILL.md`) / 通用 Prompt |
+| [`local-qwen9b-office-pack`](./skills/local-qwen9b-office-pack/) | 阿里千问 Qwen3.5-9B GGUF（Q4_K_M 5.4GB）本地断网部署 | **普通笔记本断网零成本审机密合同与底价表**：`--reasoning-budget 0` 提速5倍一键启动脚本 + 离线法务/财务指令集 | Agent Skill (`SKILL.md`) / 通用 Prompt |
+| [`comfy-doubao-visual-workflow`](./skills/comfy-doubao-visual-workflow/) | 字节豆包工作 × 2026新版 ComfyUI（内置 Qwen3.5 视觉节点） | **免写英文提示词烂图变大片与 2D转3D 视觉流**：参考图自动反推大师级摄影 Prompt + 豆包宣发脚本组合拳 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 | [`gemba-truth-walk`](./skills/gemba-truth-walk/) | 格力直播“提前备好咖啡”热议 + 《丰田生产方式》现地现物（Gemba Walk） | **拆掉“样板间迎检”与防翻车假样本**：扫描零容错造假风险、演练拆穿下属“提前垫底”、生成《真现场免责巡检三步单》 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 | [`chaotic-flow-architect`](./skills/chaotic-flow-architect/) | 亚马逊仓库“乱序存储（Chaotic Storage）” + 高德拉特《目标》约束理论 | **砍掉“假整齐税”打造高流转系统**：X光扫描面子秩序内耗、对练怕乱套的强迫症主管、生成《唯一编码+热频前置+随手微盘一页纸方案》 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 | [`friction-cut-architect`](./skills/friction-cut-architect/) | 惠州工厂 WMS “37步砍成2次物理按键” + 唐·诺曼《设计心理学》 | **砍掉逼疯一线的“系统摩擦力”**：X光扫出电子镣铐废步骤、对练怕丢数据的IT/内控、生成《≤3步盲操与后台自动关联一页纸改造卡》 | Agent Skill (`SKILL.md`) / 通用 Prompt |
