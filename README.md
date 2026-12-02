@@ -91,6 +91,7 @@ LeanEdge-Management-Skills/
 | [`gemba-truth-walk`](./skills/gemba-truth-walk/) | 格力直播“提前备好咖啡”热议 + 《丰田生产方式》现地现物（Gemba Walk） | **拆掉“样板间迎检”与防翻车假样本**：扫描零容错造假风险、演练拆穿下属“提前垫底”、生成《真现场免责巡检三步单》 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 | [`chaotic-flow-architect`](./skills/chaotic-flow-architect/) | 亚马逊仓库“乱序存储（Chaotic Storage）” + 高德拉特《目标》约束理论 | **砍掉“假整齐税”打造高流转系统**：X光扫描面子秩序内耗、对练怕乱套的强迫症主管、生成《唯一编码+热频前置+随手微盘一页纸方案》 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 | [`friction-cut-architect`](./skills/friction-cut-architect/) | 惠州工厂 WMS “37步砍成2次物理按键” + 唐·诺曼《设计心理学》 | **砍掉逼疯一线的“系统摩擦力”**：X光扫出电子镣铐废步骤、对练怕丢数据的IT/内控、生成《≤3步盲操与后台自动关联一页纸改造卡》 | Agent Skill (`SKILL.md`) / 通用 Prompt |
+| [`qwenwork-office-autopilot`](./skills/qwenwork-office-autopilot/) | 阿里千问办公 2.0（10款模型池 + Qwen4-Max 持续交付 + 组织级 Skill） | **对话直接交出可编辑 PPTX / 透视 Excel / 钉钉定时播报**：多模型按需路由 + Python 代码对账锁 + 电商/空间视觉联动 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 
 ---
 
@@ -208,6 +209,12 @@ LeanEdge-Management-Skills/
 - [01_面子工程三大死穴思维导图](./visuals/zero-frills-efficiency/01_%E9%9D%A2%E5%AD%90%E5%B7%A5%E7%A8%8B%E4%B8%89%E5%A4%A7%E6%AD%BB%E7%A9%B4%E6%80%9D%E7%BB%B4%E5%AF%BC%E5%9B%BE.png)
 - [02_伪降本死循环vs砍废活精益飞轮](./visuals/zero-frills-efficiency/02_%E4%BC%AA%E9%99%8D%E6%9C%AC%E6%AD%BB%E5%BE%AA%E7%8E%AFvs%E7%A0%8D%E5%BA%9F%E6%B4%BB%E7%B2%BE%E7%9B%8A%E9%A3%9E%E8%BD%AE.png)
 - [03_干货还是折腾10秒精益检验树](./visuals/zero-frills-efficiency/03_%E5%B9%B2%E8%B4%A7%E8%BF%98%E6%98%AF%E6%8A%98%E8%85%BE10%E7%A7%92%E7%B2%BE%E7%9B%8A%E6%A3%80%E9%AA%8C%E6%A0%91.png)
+
+### `qwenwork-office-autopilot`
+- [00_高CTR封面_对话直接交成品](./visuals/qwenwork-office-autopilot/00_%E9%AB%98CTR%E5%B0%81%E9%9D%A2_%E5%AF%B9%E8%AF%9D%E7%9B%B4%E6%8E%A5%E4%BA%A4%E6%88%90%E5%93%81.png)
+- [01_网页聊天框vs千问办公2_0架构降维图](./visuals/qwenwork-office-autopilot/01_%E7%BD%91%E9%A1%B5%E8%81%8A%E5%A4%A9%E6%A1%86vs%E5%8D%83%E9%97%AE%E5%8A%9E%E5%85%AC2_0%E6%9E%B6%E6%9E%84%E9%99%8D%E7%BB%B4%E5%9B%BE.png)
+- [02_千问办公三大脏活实操流水线](./visuals/qwenwork-office-autopilot/02_%E5%8D%83%E9%97%AE%E5%8A%9E%E5%85%AC%E4%B8%89%E5%A4%A7%E8%84%8F%E6%B4%BB%E5%AE%9E%E6%93%8D%E6%B5%81%E6%B0%B4%E7%BA%BF.png)
+- [03_10款模型切换与防翻车选型决策树](./visuals/qwenwork-office-autopilot/03_10%E6%AC%BE%E6%A8%A1%E5%9E%8B%E5%88%87%E6%8D%A2%E4%B8%8E%E9%98%B2%E7%BF%BB%E8%BD%A6%E9%80%89%E5%9E%8B%E5%86%B3%E7%AD%96%E6%A0%91.png)
 
 ---
 
