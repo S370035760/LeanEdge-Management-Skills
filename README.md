@@ -83,6 +83,8 @@ LeanEdge-Management-Skills/
 | [`sop-theater-detox`](./skills/sop-theater-detox/) | 茶颜悦色“空店口播+监控扣分”热议 + 表演式合规陷阱 + 《清单革命》 | **砍掉演给领导和监控看的“表演税”**：测出 SOP 表演含税率，把 20 条死板木偶剧本砍成 3 条真价值交付清单 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 | [`system-over-hero-builder`](./skills/system-over-hero-builder/) | 瑞幸 3.89 万店 ONE SYSTEM 系统底座 + 《系统之美》+ 防呆清单 | **戒掉“超级骨干硬撑”的人治脆弱**：演练破解老兵“怕教会徒弟饿死师傅”防备，把隐性手感萃取为 1 页防呆检查表 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 | [`zombie-process-slayer`](./skills/zombie-process-slayer/) | 马斯克五步工作法（实名要求+10%错删线+最后自动化）+ 《埃隆·马斯克传》 | **清理无主“僵尸流程”与伪自动化**：实名溯源专杀部门名义下的废表废审批，演练接住“出事你负责”阻力并启动两周灰度断奶 | Agent Skill (`SKILL.md`) / 通用 Prompt |
+| [`trust-ledger-architect`](./skills/trust-ledger-architect/) | Costco 1.5美元热狗40年不涨价 + 93%续卡率 + 《无限的游戏》 | **根治“防贼式抠小钱”流失内伤**：算清显性省钱与隐性寒心账，设计团队专属“热狗锚点”与200元免审抽检制 | Agent Skill (`SKILL.md`) / 通用 Prompt |
+| [`zero-frills-efficiency`](./skills/zero-frills-efficiency/) | 奥乐齐 ALDI 带箱上架与精兵通岗制 + 《精益思想》 | **砍掉客户不买单的“拆纸箱式面子工程”**：剥离内部雕花PPT与折返浪费，落地1专多能通岗涨薪与单品打穿 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 | [`gemba-truth-walk`](./skills/gemba-truth-walk/) | 格力直播“提前备好咖啡”热议 + 《丰田生产方式》现地现物（Gemba Walk） | **拆掉“样板间迎检”与防翻车假样本**：扫描零容错造假风险、演练拆穿下属“提前垫底”、生成《真现场免责巡检三步单》 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 | [`chaotic-flow-architect`](./skills/chaotic-flow-architect/) | 亚马逊仓库“乱序存储（Chaotic Storage）” + 高德拉特《目标》约束理论 | **砍掉“假整齐税”打造高流转系统**：X光扫描面子秩序内耗、对练怕乱套的强迫症主管、生成《唯一编码+热频前置+随手微盘一页纸方案》 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 | [`friction-cut-architect`](./skills/friction-cut-architect/) | 惠州工厂 WMS “37步砍成2次物理按键” + 唐·诺曼《设计心理学》 | **砍掉逼疯一线的“系统摩擦力”**：X光扫出电子镣铐废步骤、对练怕丢数据的IT/内控、生成《≤3步盲操与后台自动关联一页纸改造卡》 | Agent Skill (`SKILL.md`) / 通用 Prompt |
@@ -193,6 +195,16 @@ LeanEdge-Management-Skills/
 - [01_高摩擦系统三大代价思维导图](./visuals/friction-cut-architect/01_%E9%AB%98%E6%91%A9%E6%93%A6%E7%B3%BB%E7%BB%9F%E4%B8%89%E5%A4%A7%E4%BB%A3%E4%BB%B7%E6%80%9D%E7%BB%B4%E5%AF%BC%E5%9B%BE.png)
 - [02_控制死循环vs减阻飞轮逻辑图](./visuals/friction-cut-architect/02_%E6%8E%A7%E5%88%B6%E6%AD%BB%E5%BE%AA%E7%8E%AFvs%E5%87%8F%E9%98%BB%E9%A3%9E%E8%BD%AE%E9%80%BB%E8%BE%91%E5%9B%BE.png)
 - [03_流程减阻10秒决策流程图](./visuals/friction-cut-architect/03_%E6%B5%81%E7%A8%8B%E5%87%8F%E9%98%BB10%E7%A7%92%E5%86%B3%E7%AD%96%E6%B5%81%E7%A8%8B%E5%9B%BE.png)
+
+### `trust-ledger-architect`
+- [01_小账精明症三大内伤思维导图](./visuals/trust-ledger-architect/01_%E5%B0%8F%E8%B4%A6%E7%B2%BE%E6%98%8E%E7%97%87%E4%B8%89%E5%A4%A7%E5%86%85%E4%BC%A4%E6%80%9D%E7%BB%B4%E5%AF%BC%E5%9B%BE.png)
+- [02_防贼死循环vs信任复利飞轮逻辑图](./visuals/trust-ledger-architect/02_%E9%98%B2%E8%B4%BC%E6%AD%BB%E5%BE%AA%E7%8E%AFvs%E4%BF%A1%E4%BB%BB%E5%A4%8D%E5%88%A9%E9%A3%9E%E8%BD%AE%E9%80%BB%E8%BE%91%E5%9B%BE.png)
+- [03_小钱该卡还是放10秒分流树](./visuals/trust-ledger-architect/03_%E5%B0%8F%E9%92%B1%E8%AF%A5%E5%8D%A1%E8%BF%98%E6%98%AF%E6%94%BE10%E7%A7%92%E5%88%86%E6%B5%81%E6%A0%91.png)
+
+### `zero-frills-efficiency`
+- [01_面子工程三大死穴思维导图](./visuals/zero-frills-efficiency/01_%E9%9D%A2%E5%AD%90%E5%B7%A5%E7%A8%8B%E4%B8%89%E5%A4%A7%E6%AD%BB%E7%A9%B4%E6%80%9D%E7%BB%B4%E5%AF%BC%E5%9B%BE.png)
+- [02_伪降本死循环vs砍废活精益飞轮](./visuals/zero-frills-efficiency/02_%E4%BC%AA%E9%99%8D%E6%9C%AC%E6%AD%BB%E5%BE%AA%E7%8E%AFvs%E7%A0%8D%E5%BA%9F%E6%B4%BB%E7%B2%BE%E7%9B%8A%E9%A3%9E%E8%BD%AE.png)
+- [03_干货还是折腾10秒精益检验树](./visuals/zero-frills-efficiency/03_%E5%B9%B2%E8%B4%A7%E8%BF%98%E6%98%AF%E6%8A%98%E8%85%BE10%E7%A7%92%E7%B2%BE%E7%9B%8A%E6%A3%80%E9%AA%8C%E6%A0%91.png)
 
 ---
 
