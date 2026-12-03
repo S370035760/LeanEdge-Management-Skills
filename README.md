@@ -92,6 +92,7 @@ LeanEdge-Management-Skills/
 | [`chaotic-flow-architect`](./skills/chaotic-flow-architect/) | 亚马逊仓库“乱序存储（Chaotic Storage）” + 高德拉特《目标》约束理论 | **砍掉“假整齐税”打造高流转系统**：X光扫描面子秩序内耗、对练怕乱套的强迫症主管、生成《唯一编码+热频前置+随手微盘一页纸方案》 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 | [`friction-cut-architect`](./skills/friction-cut-architect/) | 惠州工厂 WMS “37步砍成2次物理按键” + 唐·诺曼《设计心理学》 | **砍掉逼疯一线的“系统摩擦力”**：X光扫出电子镣铐废步骤、对练怕丢数据的IT/内控、生成《≤3步盲操与后台自动关联一页纸改造卡》 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 | [`qwenwork-office-autopilot`](./skills/qwenwork-office-autopilot/) | 阿里千问办公 2.0（10款模型池 + Qwen4-Max 持续交付 + 组织级 Skill） | **对话直接交出可编辑 PPTX / 透视 Excel / 钉钉定时播报**：多模型按需路由 + Python 代码对账锁 + 电商/空间视觉联动 | Agent Skill (`SKILL.md`) / 通用 Prompt |
+| [`doubao-work-virtual-desktop`](./skills/doubao-work-virtual-desktop/) | 字节豆包工作（Windows 独立虚拟桌面 + 云电脑 24h + 全桌面录制 Skill） | **主屏回微信副屏沙箱填老ERP不抢鼠标**：GUI 视觉跨软件操作 + 边点边说录制技能 + 手机摇操云电脑与防白烧 Token 锁 | Agent Skill (`SKILL.md`) / 通用 Prompt |
 
 ---
 
@@ -215,6 +216,12 @@ LeanEdge-Management-Skills/
 - [01_网页聊天框vs千问办公2_0架构降维图](./visuals/qwenwork-office-autopilot/01_%E7%BD%91%E9%A1%B5%E8%81%8A%E5%A4%A9%E6%A1%86vs%E5%8D%83%E9%97%AE%E5%8A%9E%E5%85%AC2_0%E6%9E%B6%E6%9E%84%E9%99%8D%E7%BB%B4%E5%9B%BE.png)
 - [02_千问办公三大脏活实操流水线](./visuals/qwenwork-office-autopilot/02_%E5%8D%83%E9%97%AE%E5%8A%9E%E5%85%AC%E4%B8%89%E5%A4%A7%E8%84%8F%E6%B4%BB%E5%AE%9E%E6%93%8D%E6%B5%81%E6%B0%B4%E7%BA%BF.png)
 - [03_10款模型切换与防翻车选型决策树](./visuals/qwenwork-office-autopilot/03_10%E6%AC%BE%E6%A8%A1%E5%9E%8B%E5%88%87%E6%8D%A2%E4%B8%8E%E9%98%B2%E7%BF%BB%E8%BD%A6%E9%80%89%E5%9E%8B%E5%86%B3%E7%AD%96%E6%A0%91.png)
+
+### `doubao-work-virtual-desktop`
+- [00_高CTR封面_桌面分身干活](./visuals/doubao-work-virtual-desktop/00_%E9%AB%98CTR%E5%B0%81%E9%9D%A2_%E6%A1%8C%E9%9D%A2%E5%88%86%E8%BA%AB%E5%B9%B2%E6%B4%BB.png)
+- [01_单桌面抢鼠vs豆包工作双沙箱架构图](./visuals/doubao-work-virtual-desktop/01_%E5%8D%95%E6%A1%8C%E9%9D%A2%E6%8A%A2%E9%BC%A0vs%E8%B1%86%E5%8C%85%E5%B7%A5%E4%BD%9C%E5%8F%8C%E6%B2%99%E7%AE%B1%E6%9E%B6%E6%9E%84%E5%9B%BE.png)
+- [02_豆包工作三大脏活实操流水线](./visuals/doubao-work-virtual-desktop/02_%E8%B1%86%E5%8C%85%E5%B7%A5%E4%BD%9C%E4%B8%89%E5%A4%A7%E8%84%8F%E6%B4%BB%E5%AE%9E%E6%93%8D%E6%B5%81%E6%B0%B4%E7%BA%BF.png)
+- [03_双沙箱10秒选型与避坑红线卡](./visuals/doubao-work-virtual-desktop/03_%E5%8F%8C%E6%B2%99%E7%AE%B110%E7%A7%92%E9%80%89%E5%9E%8B%E4%B8%8E%E9%81%BF%E5%9D%91%E7%BA%A2%E7%BA%BF%E5%8D%A1.png)
 
 ---
 
